@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Meramban Privat
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Meramban Privat
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Meramban Privat
+       *[other] Meramban Privat { -brand-full-name }
+    }
 
 ##
 
@@ -143,6 +145,8 @@ urlbar-geolocation-notification-anchor =
     .tooltiptext = Buka panel permintaan lokasi
 urlbar-localhost-notification-anchor =
     .tooltiptext = Kelola akses perangkat lokal untuk situs ini
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Kelola berbagi akses jaringan lokal Anda dengan situs ini
 urlbar-xr-notification-anchor =
     .tooltiptext = Buka panel perizinan realitas virtual
 urlbar-storage-access-anchor =
@@ -245,6 +249,8 @@ urlbar-geolocation-blocked =
     .tooltiptext = Anda telah memblokir informasi lokasi untuk situs web ini.
 urlbar-localhost-blocked =
     .tooltiptext = Anda telah memblokir sambungan perangkat lokal untuk situs web ini.
+urlbar-local-network-blocked =
+    .tooltiptext = Anda telah memblokir koneksi jaringan lokal untuk situs web ini.
 urlbar-xr-blocked =
     .tooltiptext = Anda telah memblokir akses perangkat realitas virtual untuk situs web ini.
 urlbar-web-notifications-blocked =
@@ -396,7 +402,6 @@ quickactions-cmd-print = cetak
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Simpan laman sebagai PDF
 quickactions-cmd-savepdf2 = pdf, simpan halaman
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Buka jendela pribadi
 quickactions-cmd-private = penjelajahan pribadi
@@ -791,6 +796,59 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Disponsori
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Dapatkan data pasar saham langsung di bilah pencarian Anda
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Tampilkan pembaruan pasar dan lainnya dari mitra kami saat Anda membagikan data kuiri pencarian dengan { -vendor-short-name }. <a data-l10n-name="learn-more-link">Pelajari lebih lanjut</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Tampilkan saran
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Jangan sekarang
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Jangan tampilkan saran ini
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Jangan tampilkan saran pasar
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Terima kasih atas tanggapan Anda. Anda tidak akan melihat saran pasar lagi.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Terima kasih atas tanggapan Anda. Anda tidak akan melihat saran ini lagi.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown = { $name } · Dalam { $daysUntilStart } hari
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range = { $name } · Dimulai dalam { $daysUntilStart } hari
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing = { $name } · Berakhir dalam { $daysUntilEnd } hari
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Hari ini
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Berakhir hari ini
 
 ## Strings used for buttons in the urlbar
 
@@ -1264,6 +1322,11 @@ popup-notification-xpinstall-prompt-block-url = Lihat detail
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Izinkan ekstensi berjalan di jendela pribadi
     .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Bagikan data teknis dan interaksi dengan pengembang ekstensi
+    .accesskey = s
 
 ## Pop-up warning
 
@@ -1310,3 +1373,82 @@ file-picker-crashed-save-nowhere = Dialog berkas Windows mogok. Tidak ada folder
 file-picker-crashed-show-in-folder =
     .label = Tampilkan di Folder
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Selesaikan penyiapan
+onboarding-aw-finish-setup-button =
+    .label = Selesaikan penyiapan
+    .tooltiptext = Selesaikan menyiapkan { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Perlindungan Pelacakan yang Ditingkatkan aktif
+trustpanel-etp-label-disabled = Perlindungan Pelacakan yang Ditingkatkan tidak aktif
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Perlindungan Pelacakan yang Ditingkatkan: Aktif untuk { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Perlindungan Pelacakan yang Ditingkatkan: Nonaktif untuk { $host }
+trustpanel-etp-description-enabled = Jika ada yang tampak rusak di situs ini, coba matikan perlindungan.
+trustpanel-etp-description-disabled = { -brand-product-name } berpikir perusahaan harus lebih sedikit mengikuti Anda. Kami memblokir sebanyak mungkin pelacak saat Anda mengaktifkan perlindungan.
+trustpanel-connection-label-secure = Sambungan aman
+trustpanel-connection-label-insecure = Sambungan tidak aman
+trustpanel-header-enabled = { -brand-product-name } berjaga-jaga
+trustpanel-description-enabled = Anda terlindungi. Jika kami menemukan sesuatu, kami akan memberi tahu Anda
+trustpanel-header-disabled = Anda mematikan perlindungan
+trustpanel-description-disabled = { -brand-product-name } sedang tidak bertugas. Kami menyarankan untuk mengaktifkan kembali perlindungan.
+trustpanel-clear-cookies-button = Bersihkan kuki dan data situs
+trustpanel-privacy-link = Pengaturan Privasi
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Bersihkan kuki dan data situs untuk { $host }
+trustpanel-clear-cookies-description = Menghapus kuki dan data situs mungkin mengeluarkan Anda dari situs web dan menghapus keranjang belanja.
+trustpanel-clear-cookies-subview-button-clear = Bersihkan
+trustpanel-clear-cookies-subview-button-cancel = Batal
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Perlindungan sambungan untuk { $host }
+trustpanel-connection-secure = Anda terhubung dengan aman ke situs ini.
+trustpanel-connection-not-secure = Anda tidak terhubung dengan aman ke situs ini.
+trustpanel-siteinformation-morelink = Informasi situs lebih lanjut
+trustpanel-blocker-see-all = Lihat Semua
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Perlindungan pelacakan untuk { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = <span>{ $count }</span> Pelacak diblokir di situs ini
+trustpanel-blocker-description = { -brand-product-name } berpikir perusahaan harus lebih sedikit mengikuti Anda. Jadi kami memblokir sebanyak yang kami bisa.
+trustpanel-blocked-header = { -brand-product-name } memblokir hal-hal berikut untuk Anda:
+trustpanel-tracking-header = { -brand-product-name } mengizinkan hal ini agar situs tidak rusak:
+trustpanel-tracking-description = Tanpa pelacak, beberapa tombol, formulir, dan bidang info masuk mungkin tidak berfungsi.
+trustpanel-insecure-section-header = Sambungan Anda tidak aman
+trustpanel-insecure-description = Data yang Anda kirim ke situs ini tidak dienkripsi. Itu bisa dilihat, dicuri, atau diubah.
+trustpanel-list-label-tracking-cookies = { $count } Kuki pelacak lintas situs
+trustpanel-list-label-fingerprinter = { $count } Penyidik Jari
+trustpanel-list-label-social-tracking = { $count } Pelacak media sosial
+trustpanel-list-label-cryptominer = { $count } Penambang Mata Uang Kripto
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } memblokir { $count } pelacak media sosial
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name } mengizinkan { $count } pelacak media sosial
+trustpanel-social-tracking-tab-list-header = Situs berikut mencoba melacak Anda:
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name } memblokir { $count } kuki pelacakan lintas situs
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name } mengizinkan { $count } kuki pelacakan lintas situs
+trustpanel-tracking-cookies-tab-list-header = Situs berikut mencoba melacak Anda:
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } memblokir { $count } pelacak
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name } mengizinkan { $count } pelacak
+trustpanel-tracking-content-tab-list-header = Situs berikut mencoba melacak Anda:
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } memblokir { $count } penyidik jari
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } mengizinkan { $count } penyidik jari
+trustpanel-fingerprinter-list-header = Situs-situs berikut mencoba menyidik jari Anda:
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } memblokir { $count } penambang mata uang kripto
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } mengizinkan { $count } penambang mata uang kripto
+trustpanel-cryptominer-tab-list-header = Situs-situs berikut mencoba untuk melakukan penambangan kripto:

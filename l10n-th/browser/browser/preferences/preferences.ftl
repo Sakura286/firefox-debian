@@ -4,9 +4,6 @@
 
 do-not-track-description = ส่งสัญญาณ “Do Not Track” ให้กับเว็บไซต์ว่าคุณไม่ต้องการถูกติดตาม
 do-not-track-removal = เราไม่รองรับสัญญาณ “Do Not Track” อีกต่อไป
-do-not-track-description2 =
-    .label = ส่งคำขอ “Do Not Track” ให้กับเว็บไซต์
-    .accesskey = ม
 do-not-track-learn-more = เรียนรู้เพิ่มเติม
 do-not-track-option-default-content-blocking-known =
     .label = เฉพาะเมื่อ { -brand-short-name } ถูกตั้งให้ปิดกั้นตัวติดตามที่รู้จัก
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = บอกเว็บไซต์ไม่ให้ขายหรือแบ่งปันข้อมูลของฉัน
     .accesskey = บ
 non-technical-privacy-header = ค่าปรับแต่งความเป็นส่วนตัวของเว็บ
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = ปิด
+do-not-track-removal2 =
+    .label = เราไม่รองรับสัญญาณ “Do Not Track” อีกต่อไป
 
 ## Browser Restart Dialog
 
@@ -256,10 +257,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = การเลือกสีของคุณมีผลเหนือรูปลักษณ์ของเว็บไซต์ <a data-l10n-name="colors-link">จัดการสี</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = การเลือกสีของคุณมีผลเหนือรูปลักษณ์ของเว็บไซต์
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = จัดการชุดตกแต่งของ { -brand-short-name } ใน <a data-l10n-name="themes-link">ส่วนขยายและชุดตกแต่ง</a>
@@ -533,7 +530,7 @@ browsing-search-on-start-typing =
     .label = ค้นหาข้อความเมื่อคุณเริ่มพิมพ์
     .accesskey = ว
 browsing-picture-in-picture-toggle-enabled =
-    .label = เปิดใช้งานการควบคุมวิดีโอที่เล่นควบคู่
+    .label = เปิดใช้งานการควบคุมวิดีโอแบบภาพซ้อนภาพ
     .accesskey = ป
 browsing-picture-in-picture-learn-more = เรียนรู้เพิ่มเติม
 browsing-media-control =
@@ -668,16 +665,16 @@ search-engine-default-private-desc-2 = เลือกเครื่องม�
 search-separate-default-engine =
     .label = ใช้เครื่องมือค้นหานี้ในหน้าต่างส่วนตัว
     .accesskey = U
-search-suggestions-header = ข้อเสนอแนะการค้นหา
+search-suggestions-header = คำแนะนำการค้นหา
 search-suggestions-desc = เลือกว่าจะทำให้เครื่องมือค้นหาปรากฏขึ้นมาอย่างไร
 search-suggestions-option =
-    .label = ให้ข้อเสนอแนะการค้นหา
+    .label = ให้คำแนะนำการค้นหา
     .accesskey = ห
 search-show-suggestions-option =
-    .label = แสดงข้อเสนอแนะการค้นหา
+    .label = แสดงคำแนะนำการค้นหา
     .accesskey = ส
 search-show-suggestions-url-bar-option =
-    .label = แสดงข้อเสนอแนะการค้นหาในผลลัพธ์ของแถบที่อยู่
+    .label = แสดงคำแนะนำการค้นหาในผลลัพธ์ของแถบที่อยู่
     .accesskey = ส
 # With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar.
@@ -694,11 +691,11 @@ search-show-search-term-option =
 # "ahead" refers to location (appearing most proximate to), not time
 # (appearing before).
 search-show-suggestions-above-history-option =
-    .label = แสดงข้อเสนอแนะการค้นหานำหน้าประวัติการเรียกดูในผลลัพธ์ของแถบที่อยู่
+    .label = แสดงคำแนะนำการค้นหานำหน้าประวัติการเรียกดูในผลลัพธ์ของแถบที่อยู่
 search-show-suggestions-private-windows =
     .label = แสดงคำแนะนำการค้นหาในหน้าต่างส่วนตัว
-suggestions-addressbar-settings-generic2 = เปลี่ยนการตั้งค่าข้อเสนอแนะจากแถบที่อยู่อื่น ๆ
-search-suggestions-cant-show = ข้อเสนอแนะการค้นหาจะไม่แสดงในผลลัพธ์ของแถบตำแหน่งที่ตั้งเนื่องจากคุณได้กำหนดค่า { -brand-short-name } ให้ไม่จดจำประวัติเสมอ
+suggestions-addressbar-settings-generic2 = เปลี่ยนการตั้งค่าคำแนะนำจากแถบที่อยู่อื่น ๆ
+search-suggestions-cant-show = คำแนะนำการค้นหาจะไม่แสดงในผลลัพธ์ของแถบตำแหน่งที่ตั้งเนื่องจากคุณได้กำหนดค่า { -brand-short-name } ให้ไม่จดจำประวัติเสมอ
 search-one-click-header2 = ทางลัดการค้นหา
 search-one-click-desc = เลือกเครื่องมือค้นหาทางเลือกที่จะปรากฏด้านล่างแถบที่อยู่และแถบค้นหาเมื่อคุณเริ่มป้อนคำสำคัญ
 search-choose-engine-column =
@@ -1152,7 +1149,7 @@ addressbar-suggest = เมื่อใช้แถบที่อยู่ เ�
 # When Firefox Suggest is enabled, this replaces `addressbar-header`.
 addressbar-header-firefox-suggest = แถบที่อยู่ — { -firefox-suggest-brand-name }
 # When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
-addressbar-suggest-firefox-suggest = เลือกประเภทข้อเสนอแนะที่ปรากฏในแถบที่อยู่
+addressbar-suggest-firefox-suggest = เลือกประเภทคำแนะนำที่ปรากฏในแถบที่อยู่
 # When Firefox Suggest is enabled, a "Learn more" link appears at the end of
 # `addressbar-suggest-firefox-suggest`.
 addressbar-locbar-firefox-suggest-learn-more = เรียนรู้เพิ่มเติม
@@ -1181,23 +1178,23 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = คำสั่งด่วน
     .accesskey = ด
-addressbar-suggestions-settings = เปลี่ยนค่าปรับแต่งสำหรับข้อเสนอแนะของเครื่องมือค้นหา
+addressbar-suggestions-settings = เปลี่ยนค่าปรับแต่งสำหรับคำแนะนำของเครื่องมือค้นหา
 addressbar-locbar-showrecentsearches-option =
     .label = แสดงการค้นหาล่าสุด
     .accesskey = ล
 addressbar-locbar-showtrendingsuggestions-option =
-    .label = แสดงข้อเสนอแนะการค้นหาที่กำลังมาแรง
+    .label = แสดงคำแนะนำการค้นหาที่กำลังมาแรง
     .accesskey = ม
 # Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
 addressbar-locbar-suggest-nonsponsored-option =
-    .label = ข้อเสนอแนะจาก { -brand-short-name }
+    .label = คำแนะนำจาก { -brand-short-name }
 addressbar-locbar-suggest-nonsponsored-desc = รับคำแนะนำจากเว็บที่เกี่ยวข้องกับการค้นหาของคุณ
 addressbar-locbar-suggest-sponsored-option =
     .label = คำแนะนำจากผู้สนับสนุน
 addressbar-locbar-suggest-sponsored-desc = สนับสนุน { -brand-short-name } ด้วยคำแนะนำจากผู้สนับสนุนซึ่งแสดงเป็นครั้งคราว
 addressbar-quickactions-learn-more = เรียนรู้เพิ่มเติม
-addressbar-dismissed-suggestions-label = ข้อเสนอแนะที่ถูกปิด
-addressbar-restore-dismissed-suggestions-description = เรียกคืนข้อเสนอแนะที่ถูกปิดจากผู้สนับสนุนและ { -brand-short-name }
+addressbar-dismissed-suggestions-label = คำแนะนำที่ถูกปิด
+addressbar-restore-dismissed-suggestions-description = เรียกคืนคำแนะนำที่ถูกปิดจากผู้สนับสนุนและ { -brand-short-name }
 addressbar-restore-dismissed-suggestions-button =
     .label = เรียกคืน
 
@@ -1256,8 +1253,28 @@ content-blocking-etp-standard-tcp-rollout-description = การป้องก
 content-blocking-etp-standard-tcp-rollout-learn-more = เรียนรู้เพิ่มเติม
 content-blocking-etp-standard-tcp-title = มาพร้อมกับการป้องกันคุกกี้แบบทั้งหมด คุณลักษณะความเป็นส่วนตัวที่ทรงพลังที่สุดของเรา
 content-blocking-warning-title = ระวัง!
+content-blocking-and-isolating-etp-warning-description-3 = การตั้งค่านี้อาจทำให้บางเว็บไซต์ไม่สามารถแสดงเนื้อหาหรือทำงานได้อย่างถูกต้อง เราให้ข้อยกเว้นที่เลือกได้สำหรับเว็บไซต์ที่เรารู้ว่าอาจได้รับผลกระทบจากการกำหนดค่าของคุณ เพื่อลดโอกาสที่เว็บไซต์จะใช้งานไม่ได้ ให้อนุญาตข้อยกเว้นตัวติดตามเหล่านี้ ถ้าไซต์ดูเหมือนจะใช้งานไม่ได้ คุณสามารถปิดการป้องกันการติดตามสำหรับไซต์นั้นเพื่อโหลดทุกเนื้อหาและรายงานปัญหาเพื่อให้เราช่วยแก้ไขปัญหานั้นได้สำหรับทุกคน
+content-blocking-warning-title-2 = บางไซต์อาจใช้งานไม่ได้ด้วยการป้องกันการติดตามแบบเข้มงวด
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } แนะนำให้ใช้การตั้งค่า “แก้ไขปัญหาของไซต์” เพื่อลดคุณลักษณะและเนื้อหาไซต์ที่ใช้งานไม่ได้ ถ้าไซต์ดูเหมือนจะใช้งานไม่ได้ ให้ลองปิดการป้องกันการติดตามสำหรับไซต์นั้นเพื่อโหลดทุกเนื้อหา
 content-blocking-and-isolating-etp-warning-description-2 = การตั้งค่านี้อาจส่งผลให้บางเว็บไซต์ไม่แสดงผลเนื้อหาหรือไม่ทำงานอย่างถูกต้อง ถ้าไซต์ดูเหมือนจะใช้การไม่ได้ คุณอาจต้องปิดการป้องกันการติดตามสำหรับไซต์นั้นเพื่อโหลดเนื้อหาทั้งหมด
 content-blocking-warning-learn-how = เรียนรู้วิธี
+content-blocking-baseline-exceptions =
+    .label = อนุญาตให้ { -brand-short-name } ใช้ข้อยกเว้นที่จำเป็นโดยอัตโนมัติเพื่อหลีกเลี่ยงไม่ให้เว็บไซต์เสียหายอย่างรุนแรง
+content-blocking-baseline-exceptions-2 =
+    .label = ช่วยโหลดไซต์และคุณลักษณะโดยเลิกปิดกั้นเฉพาะองค์ประกอบจำเป็นที่อาจมีตัวติดตาม ครอบคลุมปัญหาที่พบบ่อยส่วนใหญ่
+content-blocking-convenience-exceptions =
+    .label = เปิดใช้งานข้อยกเว้นที่จำเป็นเฉพาะเพื่อแก้ไขปัญหาเล็กน้อยและเปิดใช้คุณลักษณะอำนวยความสะดวกโดยอัตโนมัติด้วย
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = เรียกคืนสิ่งต่าง ๆ เช่นวิดีโอในบทความหรือส่วนความคิดเห็น โดยเลิกปิดกั้นองค์ประกอบที่อาจมีตัวติดตาม นี่สามารถลดปัญหาของไซต์ได้ แต่จะให้การป้องกันน้อยลง และต้องใช้พร้อมด้วยการแก้ไขปัญหาหลัก ๆ
+content-blocking-baseline-label = แก้ไขปัญหาหลัก ๆ ของไซต์ (แนะนำ)
+content-blocking-convenience-label = แก้ไขปัญหาเล็ก ๆ ของไซต์
+content-blocking-exceptions-subheader = แก้ไขปัญหาของไซต์
+content-blocking-baseline-uncheck-warning-dialog-title = คุณแน่ใจหรือไม่ว่าต้องการปิดการแก้ไข?
+content-blocking-baseline-uncheck-warning-dialog-body = การตั้งค่านี้จะช่วยแก้ไขปัญหาไซต์ที่พบบ่อยที่สุดได้ ถ้าคุณปิดการตั้งค่านี้ บางไซต์อาจไม่ทำงาน และ { -brand-short-name } จะไม่สามารถช่วยแก้ไขปัญหาเหล่านั้นได้
+content-blocking-baseline-uncheck-warning-dialog-ok-button = ปิดการแก้ไข
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = เปิดการแก้ไขไว้
 content-blocking-reload-description = คุณจะต้องโหลดแท็บของคุณใหม่เพื่อใช้การเปลี่ยนแปลงเหล่านี้
 content-blocking-reload-tabs-button =
     .label = โหลดแท็บทั้งหมดใหม่
@@ -1312,6 +1329,14 @@ permissions-location = ตำแหน่งที่ตั้ง
 permissions-location-settings =
     .label = การตั้งค่า…
     .accesskey = ต
+permissions-localhost = แอปและบริการบนอุปกรณ์
+permissions-localhost-settings =
+    .label = การตั้งค่า…
+    .accesskey = ก
+permissions-local-network = อุปกรณ์เครือข่ายเฉพาะที่
+permissions-local-network-settings =
+    .label = การตั้งค่า…
+    .accesskey = ก
 permissions-xr = ความจริงเสมือน
 permissions-xr-settings =
     .label = การตั้งค่า…
@@ -1405,8 +1430,6 @@ addon-recommendations-link = เรียนรู้เพิ่มเติม
 # or builds with no Telemetry support available.
 collection-health-report-disabled = การรายงานข้อมูลถูกปิดใช้งานสำหรับการกำหนดค่าการสร้างนี้
 collection-backlogged-crash-reports-with-link = อนุญาตให้ { -brand-short-name } ส่งรายงานข้อขัดข้องในชื่อของคุณ <a data-l10n-name="crash-reports-link">เรียนรู้เพิ่มเติม</a>
-    .accesskey = ข
-collection-backlogged-crash-reports = อนุญาตให้ { -brand-short-name } ส่งรายงานข้อขัดข้องในชื่อของคุณ
     .accesskey = ข
 privacy-segmentation-section-header = คุณลักษณะใหม่ที่จะทำให้การท่องเว็บของคุณดีขึ้น
 privacy-segmentation-section-description = เมื่อเรานำเสนอคุณลักษณะที่ใช้ข้อมูลของคุณเพื่อมอบประสบการณ์ที่เป็นส่วนตัวมากขึ้น:

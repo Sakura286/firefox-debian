@@ -34,6 +34,17 @@ edit-profile-page-avatar-header-2 =
     .label = Auðkennismynd
 edit-profile-page-delete-button =
     .label = Eyða
+edit-profile-page-avatar-selector-opener-link = Breyta
+avatar-selector-icon-tab = Táknmynd
+avatar-selector-custom-tab = Sérsniðið
+avatar-selector-cancel-button =
+    .label = Hætta við
+avatar-selector-save-button =
+    .label = Vista
+avatar-selector-upload-file = Sendu inn skrá
+avatar-selector-drag-file = Eða dragðu skrá hingað
+avatar-selector-add-image = Bæta við mynd
+avatar-selector-crop = Utansníða
 edit-profile-page-no-name = Gefðu þessu notkunarsniði nafn til að hjálpa þér að finna það síðar. Endurnefndu það hvenær sem er.
 edit-profile-page-duplicate-name = Heiti notkunarsniðs er þegar í notkun. Prófaðu nýtt nafn.
 edit-profile-page-profile-saved = Vistað
@@ -82,6 +93,8 @@ profiles-light-theme = Ljóst
 profiles-dark-theme = Dökkt
 # The default system theme
 profiles-system-theme = Kerfi
+profiles-system-theme-title =
+    .title = Virkja kerfisþema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Marigold gult
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -96,6 +109,22 @@ profiles-ocean-theme-2 = Hafblátt
 profiles-terracotta-theme-2 = Múrsteinsrautt
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mosagrænt
+profiles-gray-theme = Grátt
+profiles-gray-theme-title =
+    .title = Virkja grátt þema
+profiles-yellow-theme = Gult
+profiles-yellow-theme-title =
+    .title = Virkja gult þema
+profiles-orange-theme = Appelsínugult
+profiles-orange-theme-title =
+    .title = Virkja appelsínugult þema
+profiles-red-theme = Rautt
+profiles-pink-theme = Bleikt
+profiles-purple-theme = Purpurablátt
+profiles-violet-theme = Fjólublátt
+profiles-blue-theme = Blátt
+profiles-green-theme = Grænt
+profiles-cyan-theme = Blágrænt
 
 ## Alternative text for default profile icons
 
@@ -103,20 +132,81 @@ book-avatar-alt =
     .alt = Bók
 briefcase-avatar-alt =
     .alt = Skjalataska
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Myndflötur
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Handverk
 flower-avatar-alt =
     .alt = Blóm
+folder-avatar-alt =
+    .alt = Mappa
+hammer-avatar-alt =
+    .alt = Hamar
 heart-avatar-alt =
     .alt = Hjarta
+heart-rate-avatar-alt =
+    .alt = Hjartsláttur
+history-avatar-alt =
+    .alt = Ferill
+leaf-avatar-alt =
+    .alt = Lauf
+lightbulb-avatar-alt =
+    .alt = Ljósapera
+makeup-avatar-alt =
+    .alt = Förðun
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Skilaboð
+musical-note-avatar-alt =
+    .alt = Tónlistarnóta
+palette-avatar-alt =
+    .alt = Litaspjald
+paw-print-avatar-alt =
+    .alt = Þófafar
+plane-avatar-alt =
+    .alt = Flugvél
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Gjöf
 shopping-avatar-alt =
     .alt = Innkaupakarfa
+soccer-avatar-alt =
+    .alt = Fótbolti
+sparkle-single-avatar-alt =
+    .alt = Glitrandi
 star-avatar-alt =
     .alt = Stjarna
+video-game-controller-avatar-alt =
+    .alt = Leikjastýring
+custom-avatar-alt =
+    .alt = Sérsniðin auðkennismynd
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Sjálfgefið veftákn
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Demantur
+bike-avatar-alt =
+    .alt = Hjól
 
 ## Labels for default avatar icons
 
 book-avatar = Bók
 briefcase-avatar = Skjalataska
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Myndflötur
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Handverk
+custom-avatar = Sérsniðin auðkennismynd
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Sjálfgefið veftákn
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Demantur
 flower-avatar = Blóm
+folder-avatar = Mappa
+hammer-avatar = Hamar
 heart-avatar = Hjarta
 shopping-avatar = Innkaupakarfa
 star-avatar = Stjarna

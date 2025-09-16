@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Kopioi puhdas linkki
     .accesskey = n
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Kopioi ilman sivustoseurantaa
-    .accesskey = n
 text-action-paste =
     .label = Liitä
     .accesskey = i
@@ -73,3 +68,6 @@ text-action-search-text-box-clear =
     .title = Tyhjennä
 text-action-highlight-selection =
     .label = Korosta valinta
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Kommentoi valintaa

@@ -4,9 +4,6 @@
 
 do-not-track-description = საიტებისთვის „არ მითვალთვალო“ მოთხოვნის გაგზავნა
 do-not-track-removal = აღარაა მხარდაჭერილი მოთხოვნა „არ მითვალთვალო“
-do-not-track-description2 =
-    .label = გაეგზავნოს ვებსაიტებს მოთხოვნად „არ მითვალთვალო“
-    .accesskey = ზ
 do-not-track-learn-more = ვრცლად
 do-not-track-option-default-content-blocking-known =
     .label = მხოლოდ მაშინ, როცა { -brand-short-name } ზღუდავს ცნობილ მეთვალყურეებს
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = ეცნობოს ვებსაიტებს, რომ არ მსურს გაყიდონ ან გააზიარონ ჩემი მონაცემები
     .accesskey = ყ
 non-technical-privacy-header = საიტის პირადულობის პარამეტრები
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = დახურვა
+do-not-track-removal2 =
+    .label = აღარაა მხარდაჭერილი მოთხოვნა „არ მითვალთვალო“
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = თქვენ მიერ შერჩეული ფერები ჩაანაცვლებს საიტის გაფორმებას. <a data-l10n-name="colors-link">ფერების მართვა</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = თქვენ მიერ შერჩეული ფერები ჩაანაცვლებს საიტის გაფორმებას.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = გააფორმეთ { -brand-short-name } <a data-l10n-name="themes-link">გაფართოებებისა და თემების</a> განყოფილებიდან
@@ -659,7 +656,7 @@ home-prefs-trending-search-header =
 home-prefs-trending-search-description = ფართოდ გავრცელებული და ხშირად მოძიებული
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
-    .label = შეეწიეთ – { -brand-product-name }
+    .label = თანადგომა – { -brand-product-name }
 home-prefs-mission-message = ჩვენი დამკვეთები მხარს უჭერენ ჩვენს მიზანს უკეთესი ვებსივრცის ჩამოსაყალიბებლად
 home-prefs-mission-message-learn-more-link = იხილეთ, როგორ
 # Variables:
@@ -781,7 +778,7 @@ sync-signedout-account-signin3 =
 #
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
-sync-mobile-promo = Firefox ჩამოტვირთეთ <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android-ისთვის</a> ან <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS-ისთვის</a> თქვენს მობილურ მოწყობილობასთან სინქრონიზაციისთვის.
+sync-mobile-promo = Firefox ჩამოტვირთეთ <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android-ზე</a> ან <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS-ზე</a> თქვენს მობილურ მოწყობილობასთან სინქრონიზაციისთვის.
 
 ## Firefox account - Signed in
 
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = ვრცლად
 content-blocking-etp-standard-tcp-title = მოიცავს ფუნთუშებისგან ყოველმხრივ დაცვასაც, ჩვენს არნახულად მძლავრ საშუალებას პირადულობისთვის
 content-blocking-warning-title = ფრთხილად!
 content-blocking-and-isolating-etp-warning-description-3 = ამ პარამეტრმა შეიძლება, ზოგ ვებსაიტზე შიგთავსის გამოსახვისა და მუშაობისას გაუმართაობები წარმოშვას. დამატებით გთავაზობთ გამონაკლისად დატოვებას იმ საიტებისა, რომლებზე ზემოქმედებაც მოსალოდნელია მოცემული სახით გამართვისას. საიტებზე გაუმართაობების შესამცირებლად, დაამატეთ აღნიშნული მეთვალყურეები გამონაკლისებში. თუ საიტი მაინც არასათანადოდ მუშაობს, შეგიძლიათ საერთოდ გამორთოთ თვალთვალისგან დაცვა, რომ სრულად ჩაიტვირთოს შიგთავსი და გამოგვიგზავნოთ ხარვეზის შესახებ მოხსენება, რაც მის საყოველთაოდ გამოსწორებაში დაგვეხმარება.
+content-blocking-warning-title-2 = ზოგი საიტის გაუმართაობას შეიძლება იწვევდეს თვალთვალისგან მკაცრი დაცვა
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } გირჩევთ გამოიყენოთ „საიტზე ხარვეზების გამოსწორება“ გაუმართავი შესაძლებლობებისა და შიგთავსის შესამცირებლად. თუ საიტი ხარვეზიანია, სცადეთ ამ საიტზე თვალთვალისგან დაცვის გამორთვა შიგთავსის სრულად ჩასატვირთად.
 content-blocking-and-isolating-etp-warning-description-2 = ამ პარამეტრებმა შეიძლება გამოიწვიოს გაუმართაობები ზოგიერთი საიტის შიგთავსის ჩვენებასა და მუშაობაში. თუ საიტი დაზიანდება, მოგიწევთ მისი გამოთიშვა თვალთვალისგან დაცვიდან შიგთავსის სრულად ჩასატვირთად.
 content-blocking-warning-learn-how = იხილეთ როგორ
 content-blocking-baseline-exceptions =
     .label = ნების დართვა, რომ { -brand-short-name } თავადვე მიუთითებს საჭირო გამონაკლისებს ცნობილ საიტებზე გაუმართაობების ასარიდებლად.
+content-blocking-baseline-exceptions-2 =
+    .label = გეხმარებათ საიტებისა და შესაძლებლობების სათანადოდ ჩატვირთვაში შეზღუდვების მოხსნით მხოლოდ ძირითად ნაწილებზე, რომლებიც შესაძლოა მეთვალყურეებსაც შეიცავდეს. აგვარებს გავრცელებული ხარვეზების უმეტესობას.
 content-blocking-convenience-exceptions =
     .label = აგრეთვე, თავადვე მიუთითებს იმ გამონაკლისებსაც, რომლებიც მხოლოდ მცირე ხარვეზების აღმოფხვრისა და მოსახერხებელი შესაძლებლობების ხელმისაწვდომობისთვისაა საჭირო.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = აღადგენს სტატიებში გამქრალ ვიდეოებსა თუ გამოხმაურებების არეებს იმ ნაწილებზე შეზღუდვების მოხსნით, რომლებიც მეთვალყურეებს შეიძლება შეიცავდეს. ეს შეამცირებს საიტის ხარვეზებს, მაგრამ უზრუნველყოფს ნაკლებ დაცვას. მიზანშეწონილია მნიშვნელოვანი ხარვეზების გამოსასწორებლად.
+content-blocking-baseline-label = საიტზე მნიშვნელოვანი ხარვეზების გამოსწორება (სასურველია)
+content-blocking-convenience-label = საიტზე მცირე ხარვეზების გამოსწორება
+content-blocking-exceptions-subheader = საიტზე ხარვეზების გამოსწორება
+content-blocking-baseline-uncheck-warning-dialog-title = ნამდვილად გსურთ ხარვეზების გამოსწორების უარყოფა?
+content-blocking-baseline-uncheck-warning-dialog-body = ეს პარამეტრი გამოგადგებათ საიტის გავრცელებული ხარვეზების გამოსწორებაში. გამორთვის შემთხვევაში ზოგი საიტი გაუმართავად იმუშავებს და { -brand-short-name } ამ ხარვეზების აღმოფხვრაში ვერ დაგეხმარებათ.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = გასწორების გამორთვა
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = გასწორების დატოვება
 content-blocking-reload-description = საჭიროა ჩანართების ხელახლა გახსნა ცვლილებების ასახვისთვის.
 content-blocking-reload-tabs-button =
     .label = ყველა ჩანართის ხელახლა გახსნა
@@ -1391,13 +1403,13 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } – მონაცემთა აღრიცხვა და გამოყენება
 collection-header2 = { -brand-short-name } – მონაცემთა აღრიცხვა და გამოყენება
     .searchkeywords = telemetry
-preferences-collection-description = ჩვენ მთელი ძალისხმევით ვცდილობთ, მოგცეთ არჩევანის საშუალება და აღვრიცხოთ მხოლოდ ის უმცირესი მონაცემები, რომელიც მეტად გვესაჭიროება, რომ გავაუმჯობესოთ { -brand-product-name }.
+preferences-collection-description = ჩვენ მთელი ძალისხმევით ვცდილობთ, მოგცეთ არჩევანის საშუალება და აღვრიცხოთ მხოლოდ ის უმცირესი მონაცემები, რომლებიც მეტად წაგვადგება, რომ გავაუმჯობესოთ { -brand-product-name }.
 preferences-collection-privacy-notice = იხილეთ პირადულობის დაცვის განაცხადი
 preferences-across-profiles = მოცემულ პარამეტრებს ასახავს { -brand-product-name } თითოეულ პროფილზე ამ მოწყობილობაზე.
 preferences-view-profiles = ყველა პროფილის ნახვა
 collection-description = ჩვენ ვცდილობთ მოგცეთ არჩევანის უფლება და აღვრიცხოთ მხოლოდ ის მონაცემები, რომლებიც დაგვეხმარება, გავაუმჯობესოთ { -brand-short-name }. ყოველთვის დაგეკითხებით პირადი ინფორმაციის მიღებამდე.
 collection-privacy-notice = პირადი მონაცემების დაცვის განაცხადი
-collection-health-report-telemetry-disabled = თქვენ გააუქმეთ ნებართვა და შედეგად { -vendor-short-name } ვეღარ შეძლებს ტექნიკური და გამოყენების მონაცემების აღრიცხვას. აქამდე შეგროვებული ყველა მონაცემი წაიშლება 30 დღეში.
+collection-health-report-telemetry-disabled = თქვენ გაუქმებული გაქვთ ნებართვა და შედეგად { -vendor-short-name } ვეღარ აღრიცხავს ტექნიკურ და გამოყენების მონაცემებს. აქამდე შეგროვებული ყველა მონაცემი წაიშლება 30 დღეში.
 collection-health-report-telemetry-disabled-link = ვრცლად
 collection-usage-ping =
     .label = გაეგზავნოს დღიური მოხმარების უწყება { -vendor-short-name }-ს
@@ -1434,8 +1446,6 @@ addon-recommendations-link = ვრცლად
 # or builds with no Telemetry support available.
 collection-health-report-disabled = მოხსენებები გამორთულია ანაწყობის ამ კონფიგურაციისთვის
 collection-backlogged-crash-reports-with-link = ნებართვა, რომ { -brand-short-name } თავადვე გაგზავნის უეცარი გათიშვების მოხსენებებს <a data-l10n-name="crash-reports-link">ვრცლად</a>
-    .accesskey = უ
-collection-backlogged-crash-reports = ნებართვა, რომ { -brand-short-name } თავადვე გაგზავნის უეცარი გათიშვების მოხსენებებს
     .accesskey = უ
 privacy-segmentation-section-header = ახალი შესაძლებლობები მოხერხებულად სარგებლობისთვის
 privacy-segmentation-section-description = როცა გთზავაზობთ შესაძლებლობებს თქვენი მონაცემების საფუძველზე მეტად მორგებული მომსახურებისთვის:
@@ -1536,7 +1546,7 @@ preferences-doh-setting-default =
     .label = ნაგულისხმევი უსაფრთხოება
     .accesskey = ნ
 preferences-doh-default-desc = { -brand-short-name } წყვეტს, როდის გამოიყენოს დაცული DNS თქვენი პირადულობისთვის.
-preferences-doh-default-detailed-desc-1 = გამოიყენება დაცული DNS იმ მხარეში, სადაც ხელმისაწვდომია
+preferences-doh-default-detailed-desc-1 = გამოიყენება დაცული DNS იმ მხარეში, რომელშიც ხელმისაწვდომია
 preferences-doh-default-detailed-desc-2 = გამოიყენება ნაგულისხმევი DNS, თუ ხარვეზითაა დაცული DNS
 preferences-doh-default-detailed-desc-3 = გამოიყენება ადგილობრივი მომწოდებელი, თუ მისაწვდომია
 preferences-doh-default-detailed-desc-4 = გამოირთვება, როცა VPN, მშობლის ზედამხედველობა ან დაწესებულების დებულებებია ამოქმედებული

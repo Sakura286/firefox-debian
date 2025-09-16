@@ -319,8 +319,11 @@ fxa-menu-message-close-button =
     .title = Zavrieť
     .aria-label = Zavrieť
 fxa-menu-message-sign-up-button = Zaregistrujte sa
+fxa-menu-message-sign-in-button = Prihlásiť sa
+fxa-menu-message-sync-button = Spustiť synchronizáciu
 fxa-menu-message-sync-devices-primary-text = Synchronizujte všetky svoje zariadenia
 fxa-menu-message-sync-devices-secondary-text = Okamžite získajte svoje informácie – ako sú záložky a heslá – všade, kde používate { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = Okamžite získajte svoje záložky, heslá a ďalšie – všade, kde ste prihlásení do { -brand-short-name(case: "gen") }.
 fxa-menu-message-sync-devices-collapsed-text = Synchronizujte všetky svoje zariadenia
 fxa-menu-message-backup-data-primary-text = Zálohujte si údaje prehliadača
 fxa-menu-message-backup-data-secondary-text = Automaticky chráňte záložky, heslá a ďalšie informácie na všetkých svojich zariadeniach.
@@ -364,3 +367,43 @@ windows-10-eos-sync-toast-title = Inovujete na Windows 11? Nestraťte záložky 
 windows-10-eos-sync-toast-subtitle = Zálohujte si svoje dáta, aby bol { -brand-short-name } kedykoľvek pripravený na použitie, na tomto alebo ďalšom počítači.
 windows-10-eos-sync-toast-primary-label = Začať
 windows-10-eos-sync-toast-secondary-label = Pripomenúť neskôr
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = Ide o to, že { -brand-product-name } nie je predinštalovaný ako iné prehliadače od veľkých technologických spoločností.
+windows-10-eos-challenger-sync-callout-subtitle = Keď si zálohujete záložky a heslá vo { -brand-product-name(case: "loc") }, je jednoduchšie preniesť si vybraný prehliadač do ďalšieho zariadenia.
+windows-10-eos-challenger-pin-callout-subtitle = Pripnite si { -brand-shorter-name } na panel úloh, aby ste mali váš prehliadač vždy poruke, keď ho potrebujete.
+windows-10-eos-challenger-sync-primary-button = Zálohovať { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = Pripnúť { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } blokuje ťažbu kryptomien, sledovacie prvky sociálnych médií a odtlačkov prehliadača.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Sledovače nedokážu identifikovať vaše zariadenie ani vás sledovať na webe – pretože im to nedovolíme.
+windows-10-eos-sync-callout-privacy-screen-2-title = Zabezpečte si heslá a záložky pre ďalšie zariadenie.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Zálohovanie { -brand-shorter-name(case: "gen") } vám uľahčí prenášanie údajov a nastavení ochrany súkromia so sebou.
+windows-10-eos-sync-callout-privacy-info-button = Pozrite sa, čo je blokované
+windows-10-eos-callout-addons-title = Vyskúšajte doplnky: jednoduché vylepšenia, veľký vplyv
+windows-10-eos-callout-addons-subtitle = Tieto rozšírenia boli vybrané tak, aby vám pomohli zostať produktívni, chránení a bez rozptyľovania.
+windows-10-eos-callout-addons-primary-button = Pozrite si naše tipy
+windows-10-eos-sync-callout-addons-title = Nestraťte svoje doplnky pri inovácii z Windowsu 10.
+windows-10-eos-sync-callout-addons-subtitle = Synchronizujte teraz, aby boli vaše doplnky { -brand-product-name(case: "gen") } vždy k dispozícii, a to aj po zmene zariadenia.
+windows-10-eos-sync-callout-next-button = Ďalej
+windows-10-eos-sync-callout-get-started-button = Poďme na to
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Vertikálne karty a skupiny kariet sú tu!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Na základe mnohých požiadaviek prehliadač { -brand-product-name } práve pridáva nové funkcie, aby bolo prehliadanie efektívnejšie a cielené.
+windows-10-eos-feature-toast-whats-new-button = Pozrite sa, čo je nové
+windows-10-eos-feature-toast-dismiss-button = Zavrieť
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Prísna ochrana pred sledovaním môže spôsobiť zlyhanie webových stránok.</strong> Bežné problémy odstránite odblokovaním základných prvkov, ktoré by mohli obsahovať sledovacie prvky.
+etp-strict-exceptions-infobar-learn-more = Ďalšie informácie
+etp-strict-exceptions-infobar-button = Použiť opravy
+    .accesskey = o

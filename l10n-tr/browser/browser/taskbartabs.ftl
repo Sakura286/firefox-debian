@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Sekmeyi görev çubuğuna ekle
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Sekmeyi görev çubuğundan kaldır
+taskbar-tab-urlbar-button-show = Web uygulaması sayfa eylemini göster
+taskbar-tab-urlbar-button-hide = Web uygulaması sayfa eylemini gizle
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = { $name } Web Uygulaması
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = { -brand-short-name } Web Uygulamaları
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Sekmenin sesini kapat
+taskbar-tab-audio-unmute =
+    .tooltiptext = Sekmenin sesini aç

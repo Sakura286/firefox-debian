@@ -99,10 +99,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Cuddio llwybr byr sgwrsfot
-genai-menu-no-provider =
-    .label = Gofyn i'r Sgwrsfot AI
 genai-menu-choose-chatbot =
     .label = Dewis Sgwrsfot
+genai-menu-ask-generic-2 =
+    .label = Gofynnwch i'r Sgwrsfot AI
+    .accesskey = G
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Gofynnwch i { $provider }
+    .accesskey = G
+genai-menu-no-provider-2 =
+    .label = Gofynnwch i Sgwrsfot AI
+    .accesskey = G
 
 ## Chatbot header
 
@@ -126,6 +134,11 @@ genai-options-hide-shortcut =
     .label = Cuddio llwybr byr wrth ddewis testun
 genai-options-about-chatbot =
     .label = Ynghylch y sgyrsfotiau AI yn { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Gan fod y dudalen yn hir, mae hwn yn grynodeb rhannol.
 
 ## Chatbot footer
 
@@ -223,3 +236,44 @@ link-preview-reading-time =
         [many] { $range } munud o amser darllen
        *[other] { $range } munud o amser darllen
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Dydyn ni ddim yn gallu rhagweld y ddolen hon
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Ewch i'r ddolen
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Dydyn ni ddim yn gallu cynhyrchu pwyntiau allweddol ar gyfer y dudalen we hon.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Aeth rhywbeth o'i le.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Ceisiwch eto
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Gosodiadau Rhagolwg Dolen
+link-preview-settings-enable =
+    .label = Galluogi rhagolygon dolenni
+    .description = Gweld teitl y dudalen, disgrifiad a rhagor pan fyddwch chi'n defnyddio llwybr byr neu roi clic de i ddolen.
+link-preview-settings-key-points =
+    .label = Caniatáu i AI ddarllen dechrau'r dudalen a chynhyrchu pwyntiau allweddol
+link-preview-settings-long-press =
+    .label = Llwybr byr: Cliciwch a dal y ddolen am 1 eiliad (pwyso'n hir)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Gweld rhagor gydag AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = Mae { -brand-short-name } yn defnyddio AI i ddarllen dechrau'r dudalen a chynhyrchu ychydig o bwyntiau allweddol. Er mwyn blaenoriaethu eich preifatrwydd, mae hyn yn digwydd ar eich dyfais.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Newydd: Cliciwch a dal unrhyw ddolen i gael rhagolwg
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Cewch weld disgrifiad byr, yr amser darllen, a rhagor i benderfynu a yw'r ddolen yn werth ei hagor. Ar gael hefyd wrth roi clic de.
+# Header for the key points section
+link-preview-key-points-header = Prif bwyntiau
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Mae'r prif bwyntiau'n cael eu cynhyrchu gan AI ac efallai bod nhw'n cynnwys camgymeriadau.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Gosodiadau'r tro cyntaf • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Byddwch yn gweld y prif bwyntiau'n gyflymach y tro nesaf.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Gweld rhagolwg
+# Onboarding card Close button
+link-preview-onboarding-close = Cau

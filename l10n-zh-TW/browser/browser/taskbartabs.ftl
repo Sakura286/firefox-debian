@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = 將分頁新增到工具列
 taskbar-tab-urlbar-button-close =
     .tooltiptext = 從側邊欄移除分頁
+taskbar-tab-urlbar-button-show = 顯示「網頁應用程式」頁面操作
+taskbar-tab-urlbar-button-hide = 隱藏「網頁應用程式」頁面操作
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = { $name } 網頁應用程式
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = { -brand-short-name } 網頁應用程式
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = 分頁靜音
+taskbar-tab-audio-unmute =
+    .tooltiptext = 取消分頁靜音

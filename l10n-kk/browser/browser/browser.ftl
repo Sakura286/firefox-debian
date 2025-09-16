@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Жекелік шолу
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Жекелік шолу
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Жекелік шолу
+       *[other] { -brand-full-name } Жекелік шолу
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Жекелік шолу
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Хабарлама панелін ашу
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Орналасуды сұрау панелін ашу
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Осы сайт үшін жергілікті құрылғыға қол жеткізуді басқарыңыз
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Жергілікті желіге қол жеткізуді бұл сайтпен бөлісуді басқару
 urlbar-xr-notification-anchor =
     .tooltiptext = Виртуалды шынайылық рұқсаттар панелін ашу
 urlbar-storage-access-anchor =
@@ -393,7 +402,6 @@ quickactions-cmd-print = баспаға шығару
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Парақты PDF ретінде сақтау
 quickactions-cmd-savepdf2 = pdf, save page, бетті сақтау
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Жекелік шолу терезесін ашу
 quickactions-cmd-private = жекелік шолу
@@ -792,6 +800,63 @@ urlbar-result-weather-title-city-only = { $city } жерінде <strong>{ $temp
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Демеушілік
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Ұсыныстарды көрсету
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Қазір емес
+urlbar-result-realtime-opt-in-dismiss = Елемеу
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Бұл ұсыныстарды көрсетпеу
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Нарық ұсыныстарын көрсетпеу
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · { $daysUntilStart } күннен кейін
+       *[other] { $name } · { $daysUntilStart } күннен кейін
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · { $daysUntilStart } күннен кейін басталады
+       *[other] { $name } · { $daysUntilStart } күннен кейін басталады
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · { $daysUntilStart } күннен кейін аяқталады
+       *[other] { $name } · { $daysUntilStart } күннен кейін аяқталады
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Бүгін
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Бүгін аяқталады
 
 ## Strings used for buttons in the urlbar
 
@@ -1370,6 +1435,14 @@ trustpanel-blocker-header =
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-tracking-description = Трекерлерсіз кейбір батырмалар, формалар және кіру өрістері жұмыс істемеуі мүмкін.
+trustpanel-insecure-section-header = Сіздің байланысыңыз қауіпсіз емес
+trustpanel-insecure-description = Бұл сайтқа жіберіп жатқан деректер шифрленбеген. Оны көруге, ұрлауға немесе өзгертуге болады.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } сайтаралық бақылайтын cookie файлы
+       *[other] { $count } сайтаралық бақылайтын cookie файлы
+    }
 trustpanel-list-label-tracking-content = Бақылайтын мазмұн
 trustpanel-list-label-fingerprinter =
     { $count ->
@@ -1386,6 +1459,28 @@ trustpanel-list-label-cryptominer =
         [one] { $count } криптомайнер
        *[other] { $count } криптомайнер
     }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } әлеуметтік медиа трекерін бұғаттады
+       *[other] { -brand-product-name } { $count } әлеуметтік медиа трекерін бұғаттады
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } әлеуметтік медиа трекерін рұқсат етті
+       *[other] { -brand-product-name } { $count } әлеуметтік медиа трекерін рұқсат етті
+    }
+trustpanel-social-tracking-tab-list-header = Бұл сайттар сізді қадағалауға тырысуда:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын бұғаттады
+       *[other] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын бұғаттады
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын рұқсат етті
+       *[other] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын рұқсат етті
+    }
+trustpanel-tracking-cookies-tab-list-header = Бұл сайттар сізді қадағалауға тырысуда:
 trustpanel-tracking-content-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } { $count } трекерді бұғаттады

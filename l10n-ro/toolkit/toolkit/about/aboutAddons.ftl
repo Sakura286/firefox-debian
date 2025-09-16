@@ -463,7 +463,10 @@ available-updates-heading = Actualizări disponibile
 recent-updates-heading = Actualizări recente
 release-notes-loading = Se încarcă...
 release-notes-error = Ne pare rău, dar a intervenit o eroare la încărcarea notelor privind versiunea.
+addon-permissions-heading = Permisiuni
 addon-permissions-empty2 = Această extensie nu necesită nicio permisiune.
+addon-permissions-required-label = Necesare:
+addon-permissions-optional-label = Opționale:
 addon-permissions-empty = Această extensie nu necesită nicio permisiune
 addon-permissions-required = Permisiuni necesare pentru funcționalitatea de bază:
 addon-permissions-optional = Permisiuni opționale pentru funcționalitatea adăugată:
@@ -522,8 +525,6 @@ details-notification-hard-blocked-other =
     .message = Acest supliment este blocat pentru încălcarea politicilor Mozilla și a fost dezactivat.
 details-notification-unsigned-link = Mai multe informații
 details-notification-blocked = { $name } a fost dezactivat din cauza unor probleme de securitate sau stabilitate.
-details-notification-blocked2 =
-    .message = { $name } a fost dezactivat din cauza unor probleme de securitate sau stabilitate.
 details-notification-blocked-link2 = Vezi detalii
 details-notification-soft-blocked-extension-disabled =
     .message = Această extensie este restricționată pentru încălcarea politicilor Mozilla și a fost dezactivată. O poți activa, dar poate fi riscant.
@@ -536,8 +537,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Vezi detalii
 details-notification-blocked-link = Mai multe informații
 details-notification-softblocked = Se știe că { $name } poate provoca probleme de securitate sau stabilitate.
-details-notification-softblocked2 =
-    .message = Se știe că { $name } poate provoca probleme de securitate sau stabilitate.
 details-notification-softblocked-link = Mai multe informații
 details-notification-gmp-pending = { $name } va fi instalat în scurt timp.
 details-notification-gmp-pending2 =
@@ -563,6 +562,10 @@ permissions-data-addon-button = Permisiuni și date
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Folosit de extensia { $extensionName }
+addon-permissions-data-collection-heading = Colectare de date
+addon-permissions-data-collection-empty = Dezvoltatorul spune că extensia nu necesită colectarea de date.
+addon-data-collection-provided = Informații furnizate de dezvoltatorul extensiei
+addon-data-collection-learnmore = Află mai multe despre colectarea de date
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

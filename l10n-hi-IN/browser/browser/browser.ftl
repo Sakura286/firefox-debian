@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
@@ -188,7 +185,6 @@ search-one-offs-history =
 quickactions-cmd-addons2 = ऐड-ऑन
 quickactions-cmd-bookmarks = बुकमार्क
 quickactions-cmd-print = प्रिंट करें
-quickactions-cmd-savepdf = pdf
 # Opens the screenshot tool
 quickactions-screenshot3 = स्क्रीनशॉट लें
 quickactions-cmd-screenshot = स्क्रीनशॉट

@@ -4,9 +4,6 @@
 
 do-not-track-description = Invia ai siti web un segnale “Do Not Track” per chiedere di non effettuare alcun tracciamento
 do-not-track-removal = Il segnale “Do Not Track” non è più supportato
-do-not-track-description2 =
-    .label = Invia ai siti web una richiesta “Do Not Track”
-    .accesskey = b
 do-not-track-learn-more = Ulteriori informazioni
 do-not-track-option-default-content-blocking-known =
     .label = Solo quando { -brand-short-name } è impostato per bloccare gli elementi traccianti conosciuti
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Segnala ai siti web di non vendere o condividere i miei dati
     .accesskey = S
 non-technical-privacy-header = Preferenze per la privacy dei siti web
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Chiudi
+do-not-track-removal2 =
+    .label = Il segnale “Do Not Track” non è più supportato
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Le impostazioni per l’aspetto dei siti web sono sostituite dall’attuale selezione di colori. <a data-l10n-name="colors-link">Gestisci colori</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Le impostazioni per l’aspetto dei siti web sono sostituite dall’attuale selezione di colori.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gestisci i temi di { -brand-short-name } in <a data-l10n-name="themes-link">Estensioni e temi</a>
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Ulteriori informazioni
 content-blocking-etp-standard-tcp-title = Include Protezione totale per i cookie, lo strumento più potente per la protezione della privacy che abbiamo mai realizzato
 content-blocking-warning-title = Attenzione
 content-blocking-and-isolating-etp-warning-description-3 = Questa impostazione potrebbe causare la mancata visualizzazione di contenuti o impedire il corretto funzionamento di alcuni siti web. Sono disponibili delle eccezioni facoltative per i siti web che presentano incompatibilità note con questa configurazione. Per ridurre la possibilità di malfunzionamenti, consenti queste eccezioni per gli elementi traccianti. Se un sito non funziona correttamente, puoi disattivare la protezione antitracciamento per caricare tutti i contenuti e segnalare il problema, aiutandoci a risolverlo per tutti gli utenti.
+content-blocking-warning-title-2 = Alcuni siti potrebbero non funzionare correttamente con una protezione antitracciamento restrittiva
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } consiglia di utilizzare le impostazioni “Risolvi problemi con i siti” per ridurre malfunzionamenti e problemi con i contenuti. Se un sito non funziona correttamente, prova a disattivare la protezione antitracciamento per caricare tutti i contenuti.
 content-blocking-and-isolating-etp-warning-description-2 = Questa impostazione potrebbe causare in alcuni siti la mancata visualizzazione di contenuti o altri problemi di funzionamento. Se una pagina non viene visualizzata correttamente, provare a disattivare la protezione antitracciamento per quel sito per ricaricare tutti i contenuti.
 content-blocking-warning-learn-how = Scopri come
 content-blocking-baseline-exceptions =
     .label = Consenti a { -brand-short-name } di applicare automaticamente le eccezioni necessarie per evitare problemi significativi con i siti web.
+content-blocking-baseline-exceptions-2 =
+    .label = Favorisce il corretto caricamento e funzionamento dei siti sbloccando solo elementi essenziali che potrebbero contenere elementi traccianti. Questa soluzione permette di risolvere i problemi più comuni.
 content-blocking-convenience-exceptions =
     .label = Applica automaticamente anche le eccezioni necessarie solo per risolvere problemi minori e rendere disponibili funzioni utili.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Consente di ripristinare elementi come i video negli articoli o le sezioni dei commenti sbloccando componenti che potrebbero includere elementi traccianti. Questo può diminuire i problemi del sito, ma garantisce una protezione minore. È necessario utilizzarlo insieme alle correzioni per problemi gravi.
+content-blocking-baseline-label = Risolvi problemi gravi con i siti (opzione consigliata)
+content-blocking-convenience-label = Risolvi problemi minori con i siti
+content-blocking-exceptions-subheader = Risolvi problemi con i siti
+content-blocking-baseline-uncheck-warning-dialog-title = Disattivare le correzioni?
+content-blocking-baseline-uncheck-warning-dialog-body = Questa impostazione consente di risolvere i problemi più comuni con i siti. Disattivandola, alcuni siti potrebbero non funzionare e { -brand-short-name } non sarà in grado di aiutarti a risolvere questi problemi.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Disattiva correzioni
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Mantieni attive le correzioni
 content-blocking-reload-description = È necessario ricaricare le schede per applicare le modifiche.
 content-blocking-reload-tabs-button =
     .label = Ricarica tutte le schede
@@ -1337,7 +1349,7 @@ permissions-localhost = App e servizi del dispositivo
 permissions-localhost-settings =
     .label = Impostazioni
     .accesskey = m
-permissions-local-network = Dispositivi di rete locali
+permissions-local-network = Dispositivi di rete locale
 permissions-local-network-settings =
     .label = Impostazioni…
     .accesskey = z
@@ -1434,8 +1446,6 @@ addon-recommendations-link = Ulteriori informazioni
 # or builds with no Telemetry support available.
 collection-health-report-disabled = L’invio dei dati è stato disattivato nella configurazione utilizzata per questa versione
 collection-backlogged-crash-reports-with-link = Consenti a { -brand-short-name } di inviare segnalazioni di arresto anomalo in sospeso <a data-l10n-name="crash-reports-link">Ulteriori informazioni</a>
-    .accesskey = C
-collection-backlogged-crash-reports = Consenti a { -brand-short-name } di inviare segnalazioni di arresto anomalo in sospeso
     .accesskey = C
 privacy-segmentation-section-header = Nuove funzioni per migliorare la navigazione
 privacy-segmentation-section-description = Quando introduciamo nuove funzioni che utilizzano i tuoi dati per offrire un’esperienza più personale:
@@ -1572,4 +1582,3 @@ preferences-doh-manage-exceptions =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
-

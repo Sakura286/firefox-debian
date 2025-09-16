@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Emba’egueru { $previo
 mr1-onboarding-theme-header = Eñemomba’e hese
 mr1-onboarding-theme-subtitle = Eñemomba’e { -brand-short-name } peteĩ téma ndive
 mr1-onboarding-theme-secondary-button-label = Ani ko’ág̃a
-newtab-wallpaper-onboarding-title = Eiporukuaa sa’y sa’imi
-newtab-wallpaper-onboarding-subtitle = Eiporavo mba’erechaha rugua emoporãve hag̃ua tendayke pyahu
-newtab-wallpaper-onboarding-primary-button-label = Emoĩ mba’erechaha rugua
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Téma apopyvusu
 mr1-onboarding-theme-label-light = Tesakã
@@ -448,10 +445,16 @@ onboarding-checklist-sign-up = Eike térã eñemboheraguapy ne mba’etépe
 
 tab-groups-onboarding-feature-callout-title = Eiporu tendayke aty eime porãve ha epayve hag̃ua
 tab-groups-onboarding-feature-callout-subtitle = Eñeorganisa emoĩvo peteĩ tendayke ambuéva ári emoheñói hag̃ua aty peteĩha.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Ejuhu aty rendayke poravoha Tysýi opaite tendayképe ejapose vove.
 tab-groups-onboarding-create-group-title-2 = Ag̃aite ejuhukuaátama ne rendayke aty ko’ápe.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Ejuhu nde atykuéra ehekávo ñeikundaha rupápe.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Embotývo tendayke aty, embojuruja jey poravoha Tysýi guive opaite tendayke ejapose vove.
 tab-groups-onboarding-saved-groups-title-2 = Emboty vove tendayke aty, embojurujakuaa jey ko’ápe ejapose vove.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Ejuhu nde atykuéra oñembotýva ehekávo ñeikundaha rupápe.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Embojuruja jey tendayke aty poravoha Tysýi opaite tendayképe ejapose vove.
 tab-groups-onboarding-session-restore-title = Embojuruja jey ne rendayke aty ápe ejapose vove.
 tab-groups-onboarding-dismiss = MONEĨ
 

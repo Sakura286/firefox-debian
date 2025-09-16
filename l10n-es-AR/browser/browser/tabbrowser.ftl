@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = No mostrar este diálogo de nuevo.
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Atención
-tabbrowser-confirm-close-duplicate-tabs-text = Mantendremos abierta la última pestaña activa
 tabbrowser-confirm-close-all-duplicate-tabs-title = ¿Quiere cerrar las pestañas duplicadas?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Cerraremos las pestañas duplicadas en esta ventana. La última pestaña activa permanecerá abierta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Cerrar las pestañas
@@ -238,8 +236,8 @@ tab-group-editor-color-selector =
     .aria-label = Color del grupo de pestañas
 tab-group-editor-color-selector2-blue = Azul
     .title = Azul
-tab-group-editor-color-selector2-purple = Púrpura
-    .title = Púrpura
+tab-group-editor-color-selector2-purple = Violeta
+    .title = Violeta
 tab-group-editor-color-selector2-cyan = Cian
     .title = Cian
 tab-group-editor-color-selector2-orange = Naranja

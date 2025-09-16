@@ -477,7 +477,10 @@ available-updates-heading = Даступныя абнаўленні
 recent-updates-heading = Нядаўнія абнаўленні
 release-notes-loading = Загрузка…
 release-notes-error = Выбачайце, здарылася памылка пры загрузцы заўваг да выпуску.
+addon-permissions-heading = Дазволы
 addon-permissions-empty2 = Гэта пашырэнне не патрабуе якіх-небудзь дазволаў.
+addon-permissions-required-label = Патрэбны:
+addon-permissions-optional-label = Неабавязкова:
 addon-permissions-empty = Гэта пашырэнне не патрабуе якіх-небудзь дазволаў
 addon-permissions-required = Неабходныя дазволы для асноўнай функцыянальнасці:
 addon-permissions-optional = Неабавязковыя дазволы для дадатковай функцыянальнасці:
@@ -536,8 +539,6 @@ details-notification-hard-blocked-other =
     .message = Гэты дадатак заблакаваны за парушэнне палітык Mozilla і быў адключаны.
 details-notification-unsigned-link = Больш звестак
 details-notification-blocked = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
-details-notification-blocked2 =
-    .message = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-blocked-link2 = Паказаць падрабязнасці
 details-notification-soft-blocked-extension-disabled =
     .message = Гэта пашырэнне абмежавана з-за парушэння палітык Mozilla і было адключана. Вы можаце ўключыць яго, але гэта можа быць рызыкоўна.
@@ -550,8 +551,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Паказаць падрабязнасці
 details-notification-blocked-link = Падрабязней
 details-notification-softblocked = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
-details-notification-softblocked2 =
-    .message = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-softblocked-link = Падрабязней
 details-notification-gmp-pending = { $name } будзе хутка усталявана.
 details-notification-gmp-pending2 =
@@ -577,6 +576,10 @@ permissions-data-addon-button = Дазволы і дадзеныя
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Выкарыстоўваецца пашырэннем { $extensionName }
+addon-permissions-data-collection-heading = Збор дадзеных
+addon-permissions-data-collection-empty = Распрацоўшчык сцвярджае, што гэта пашырэнне не патрабуе збору дадзеных.
+addon-data-collection-provided = Інфармацыя прадастаўлена распрацоўшчыкам пашырэння
+addon-data-collection-learnmore = Даведацца больш пра збор дадзеных
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

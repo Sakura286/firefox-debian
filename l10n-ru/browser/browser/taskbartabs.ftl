@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Добавить вкладку на панель задач
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Удалить вкладку с панели задач
+taskbar-tab-urlbar-button-show = Показывать действия на странице веб-приложения
+taskbar-tab-urlbar-button-hide = Скрыть действия на странице веб-приложения
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = Веб-приложение { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = Веб-приложения { -brand-short-name }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Убрать звук во вкладке
+taskbar-tab-audio-unmute =
+    .tooltiptext = Восстановить звук во вкладке

@@ -95,6 +95,8 @@ profiles-light-theme = Világos
 profiles-dark-theme = Sötét
 # The default system theme
 profiles-system-theme = Rendszer
+profiles-system-theme-title =
+    .title = Rendszertéma alkalmazása
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Körömvirágsárga
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -109,6 +111,38 @@ profiles-ocean-theme-2 = Óceánkék
 profiles-terracotta-theme-2 = Téglavörös
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mohazöld
+profiles-gray-theme = Szürke
+profiles-gray-theme-title =
+    .title = Szürke téma alkalmazása
+profiles-yellow-theme = Sárga
+profiles-yellow-theme-title =
+    .title = Sárga téma alkalmazása
+profiles-orange-theme = Narancs
+profiles-orange-theme-title =
+    .title = Narancs téma alkalmazása
+profiles-red-theme = Piros
+profiles-red-theme-title =
+    .title = Vörös téma alkalmazása
+profiles-pink-theme = Rózsaszín
+profiles-pink-theme-title =
+    .title = Rózsaszín téma alkalmazása
+profiles-purple-theme = Lila
+profiles-purple-theme-title =
+    .title = Lila téma alkalmazása
+profiles-violet-theme = Ibolya
+profiles-violet-theme-title =
+    .title = Ibolya téma alkalmazása
+profiles-blue-theme = Kék
+profiles-blue-theme-title =
+    .title = Kék téma alkalmazása
+profiles-green-theme = Zöld
+profiles-green-theme-title =
+    .title = Zöld téma alkalmazása
+profiles-cyan-theme = Cián
+profiles-cyan-theme-title =
+    .title = Cián téma alkalmazása
+profiles-custom-theme-title =
+    .title = Egyéni téma alkalmazása
 
 ## Alternative text for default profile icons
 

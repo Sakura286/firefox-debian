@@ -95,6 +95,8 @@ profiles-light-theme = Tesakã
 profiles-dark-theme = Ypytũ
 # The default system theme
 profiles-system-theme = Apopyvusu
+profiles-system-theme-title =
+    .title = Emoĩ téma apopyvusugua
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Sa’yju narã overáva
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -109,6 +111,38 @@ profiles-ocean-theme-2 = Hovy mbarete
 profiles-terracotta-theme-2 = Pytã ladríllo
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Ehecha ygáu
+profiles-gray-theme = Hũngy
+profiles-gray-theme-title =
+    .title = Emoĩ téma hũngýva
+profiles-yellow-theme = Sa’yju
+profiles-yellow-theme-title =
+    .title = Emoĩ téma sa’yjúva
+profiles-orange-theme = Narãha
+profiles-orange-theme-title =
+    .title = Emoĩ téma narãva
+profiles-red-theme = Ñanduti
+profiles-red-theme-title =
+    .title = Emoĩ téma pytãva
+profiles-pink-theme = Pytãngy
+profiles-pink-theme-title =
+    .title = Emoĩ téma pytãngýva
+profiles-purple-theme = Pytãũ
+profiles-purple-theme-title =
+    .title = Emoĩ téma pytãũva
+profiles-violet-theme = Líla
+profiles-violet-theme-title =
+    .title = Emoĩ téma lilaũva
+profiles-blue-theme = Hovy
+profiles-blue-theme-title =
+    .title = Emoĩ téma hovýva
+profiles-green-theme = Vérde
+profiles-green-theme-title =
+    .title = Emoĩ téma hovýũva
+profiles-cyan-theme = Hovyũ
+profiles-cyan-theme-title =
+    .title = Emoĩ téma siánva
+profiles-custom-theme-title =
+    .title = Emoĩ téma nemba’etéva
 
 ## Alternative text for default profile icons
 
@@ -162,6 +196,8 @@ sparkle-single-avatar-alt =
     .alt = Mba’erendy
 star-avatar-alt =
     .alt = Mbyja
+video-game-controller-avatar-alt =
+    .alt = Videojuego rechaha
 custom-avatar-alt =
     .alt = Avatar mboavapyre
 # Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
@@ -209,7 +245,14 @@ shopping-avatar = Mba’yruguata’i jejoguaha
 soccer-avatar = Mangapykuaa
 sparkle-single-avatar = Mba’erendy
 star-avatar = Mbyja
+video-game-controller-avatar = Videojuego rechaha
 custom-avatar-crop-back-button =
     .aria-label = Tapykue
+custom-avatar-crop-view =
+    .aria-label = Ta’ãnga rechaha michĩva
+custom-avatar-crop-area =
+    .aria-label = Emoĩporã ñekytirã
+custom-avatar-drag-handle =
+    .aria-label = Emoambue ñekytirã tuichakue
 barbell-avatar = Bárra mba’epohýi reheve
 bike-avatar = Vísi

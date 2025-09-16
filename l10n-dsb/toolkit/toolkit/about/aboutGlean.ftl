@@ -21,6 +21,7 @@ about-glean-category-manual-testing = Manuelne testowanje
 about-glean-category-adhoc-testing = Testowanje ad hoc
 about-glean-category-profiler = Wugbaśowu analyzu wužywaś
 about-glean-category-about-data = Wó datach
+about-glean-category-metrics-table = Tabela metrikow
 about-glean-upload-enabled = Nagraśe datow jo zmóžnjone.
 about-glean-upload-disabled = Nagraśe datow jo znjemóžnjone.
 about-glean-upload-enabled-local = Nagraśe datow jo jano za słanje na lokalny serwer zmóžnjone.
@@ -140,6 +141,36 @@ about-glean-about-data-list-item-debug-ping-viewer =
 about-glean-about-data-list-item-firefox-profiler =
     Aby wugbaśowy profil registrěrował a wšykne nagrate metriki wiźeł, wužywajśo pšosym
     <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a>.
+about-glean-metrics-table-header = Wšykne metriki
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = Kategorija
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = Mě
+# This message refers to a given metric's metric type.
+about-glean-metrics-table-header-type = Typ
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = Gódnota
+# This message refers to the UI action buttons for a given metric.
+about-glean-metrics-table-header-actions = Akcije
+# Label displayed near an input field that can be used to filter metrics
+about-glean-label-for-filter-metrics = Filter
+# This message sits alongside an input field, further describing its purpose.
+# Category refers to the category in which a given metric is recorded.
+# Name refers to the name of a given metric.
+# Type refers to a given metric's metric type.
+# Value refers to the underlying value of a given metric.
+# "Simple type" refers to a value type that does not have deeply-nested data, such as a boolean, number, string, or list of strings.
+about-glean-description-for-filter-metrics = To buźo tabelu dołojce pó kategoriji, mjenju, typje a gódnośe filtrowaś (jolic gódnota jo jadnory typ).
+about-glean-button-load-all = Wšykne gódnoty zacytaś
+about-glean-button-load-value = Zacytaś
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = Dokumenty
+about-glean-button-watch = Wobglědowaś
+# Meaning "to stop watching"
+about-glean-button-unwatch = Wěcej wobglědowaś
+# Do not translate strings between <code> </code> tags.
+about-glean-labeled-metric-warning = Pópisane metriki se w naglěźe <code>about:glean</code> hyšći njepódpěraju.
+about-glean-unknown-metric-type-warning = Njeznaty typ metriki.
 about-glean-about-data-explanation =
     Aby lisćinu zgromaźonych datow pśepytował, konsultěrujśo
     <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Słownik</a>.

@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Тамошобинии хусусӣ
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Тамошобинии хусусӣ
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Тамошобинии хусусӣ
+       *[other] Тамошобинии хусусии «{ -brand-full-name }»
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Тамошобинии махфӣ
 
 ##
 
@@ -401,7 +406,6 @@ quickactions-cmd-print = чоп кардан
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Нигоҳ доштани саҳифа ҳамчун PDF
 quickactions-cmd-savepdf2 = pdf, нигоҳ доштани саҳифа
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Кушодани равзанаи хусусӣ
 quickactions-cmd-private = тамошобинии хусусӣ
@@ -806,6 +810,8 @@ urlbar-result-weather-provider-sponsored = { $provider } · Сарпарастӣ
 
 # This string is shown as title when Market suggestion are disabled.
 urlbar-result-market-opt-in-title = Маълумотро дар бораи бозори коғазҳои қиматнок бевосита аз навори ҷустуҷӯ гиред
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Навсозиҳои бозоршиносӣ ва маълумоти дигар аз шарикони мо нишон додо мешавад вақте ки шумо маълумоти дархости ҷустуҷӯро бо «{ -vendor-short-name }» мубодила мекунед. <a data-l10n-name="learn-more-link">Маълумоти бештар</a>
 # This string is shown as button to activate online when realtime suggestion are disabled.
 urlbar-result-realtime-opt-in-allow = Нишон додани пешниҳодҳо
 # This string is shown in split button to dismiss activation the Realtime suggestion.
@@ -821,6 +827,49 @@ urlbar-result-dismissal-acknowledgment-market = Ташаккур барои из
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = Ташаккур барои изҳори назари шумо. Ба шумо дигар пешниҳодҳои зерин нишон дода намешаванд.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Пас аз { $daysUntilStart } рӯз
+       *[other] { $name } · Пас аз { $daysUntilStart } рӯз
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Пас аз { $daysUntilStart } рӯз оғоз мешавад
+       *[other] { $name } · Пас аз { $daysUntilStart } рӯз оғоз мешавад
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Пас аз { $daysUntilEnd } рӯз ба анҷом мерасад
+       *[other] { $name } · Пас аз { $daysUntilEnd } рӯз ба анҷом мерасад
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Имрӯз
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Имрӯз ба анҷом мерасад
 
 ## Strings used for buttons in the urlbar
 

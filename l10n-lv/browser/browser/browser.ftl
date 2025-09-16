@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -281,7 +278,6 @@ quickactions-print2 = Drukāt lapu
 quickactions-cmd-print = drukāt
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Saglabāt lapu kā PDF
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Atvērt privāto logu
 quickactions-cmd-private = privātā pārlūkošana

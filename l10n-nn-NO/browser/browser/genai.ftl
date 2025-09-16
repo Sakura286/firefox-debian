@@ -86,8 +86,6 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul samtalerobot-snarveg
-genai-menu-no-provider =
-    .label = Spør ein AI Chatbot
 genai-menu-choose-chatbot =
     .label = Vel ein AI Chatbot
 genai-menu-ask-generic-2 =
@@ -123,6 +121,11 @@ genai-options-hide-shortcut =
     .label = Skjul snarveg når du vel tekst
 genai-options-about-chatbot =
     .label = Om AI-samtalerobotar i { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = På grunn av at sida er lang, er dette eit delvis samandrag.
 
 ## Chatbot footer
 
@@ -216,3 +219,44 @@ link-preview-reading-time =
         [one] { $range } minutt lesetid
        *[other] { $range } minutt lesetid
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Vi kan ikkje førehandsvise denne lenka
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Besøk lenke
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Vi kan ikkje generere hovudpunkt for denne nettsida.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Noko gjekk gale
+# Text for the retry link when generation fails
+link-preview-generation-retry = Prøv igjen
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Innstillingar for førehandsvising av lenke
+link-preview-settings-enable =
+    .label = Aktiver førehandsvisingar av lenker
+    .description = Sjå sidetittel, beskriving og meir når du brukar snarvegen eller høgreklikkar på ei lenke.
+link-preview-settings-key-points =
+    .label = La AI lese byrjinga av sida og generere hovudpunkt
+link-preview-settings-long-press =
+    .label = Snarveg: Klikk og hald inne lenka i 1 sekund (langt trykk)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Sjå meir med AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } brukar kunstig intelligens til å lese byrjinga av sida og generere nokre viktige punkt. For å prioritere personvernet ditt, skjer dette på eininga di.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nyheit: Klikk og hald inne kva lenkje som helst for ei førehandsvising
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Sjå ei kort beskriving, lesetid og meir for å avgjere om lenka er verd å opne. Også tilgjengeleg med høgreklikk.
+# Header for the key points section
+link-preview-key-points-header = Hovudpunkt
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Hovudpunkt er AI-generert og kan innehalde feil.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Førstegongsoppsett • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Du vil sjå hovudpunkt raskare neste gong.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Sjå ei førehandsvisning
+# Onboarding card Close button
+link-preview-onboarding-close = Lat att

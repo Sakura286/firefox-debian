@@ -4,9 +4,6 @@
 
 do-not-track-description = Trimite site-urilor web un semnal „Nu urmări” pentru a indica faptul că nu vrei să fii urmărit
 do-not-track-removal = Nu mai acceptăm semnalul „Nu urmări”
-do-not-track-description2 =
-    .label = Trimite site-urilor web o solicitare „Nu urmări”
-    .accesskey = d
 do-not-track-learn-more = Află mai multe
 do-not-track-option-default-content-blocking-known =
     .label = Numai când { -brand-short-name } este setat să blocheze elemente de urmărire cunoscute
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Spune site-urilor web să nu-mi vândă sau să nu-mi partajeze datele
     .accesskey = s
 non-technical-privacy-header = Preferințe de confidențialitate pe site-uri web
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Închide
+do-not-track-removal2 =
+    .label = Nu mai oferim suport pentru semnalul „Nu mă urmări”
 
 ## Browser Restart Dialog
 
@@ -271,10 +272,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Alegerile tale de culoare suprascriu aspectul site-urilor web. <a data-l10n-name="colors-link">Gestionează culorile</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Alegerile tale de culoare suprascriu aspectul site-urilor web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gestionează temele { -brand-short-name } în <a data-l10n-name="themes-link">Extensii și teme</a>
@@ -610,7 +607,7 @@ choose-bookmark =
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Conținutul paginii de { -firefox-home-brand-name }
-home-prefs-content-description2 = Alege ce conținut vrei pe ecranul de { -firefox-home-brand-name }.
+home-prefs-content-description2 = Alege ce conținut vrei pe ecranul { -firefox-home-brand-name }.
 home-prefs-search-header =
     .label = Căutare web
 home-prefs-shortcuts-header =
@@ -683,7 +680,7 @@ search-bar-hidden =
 search-bar-shown =
     .label = Adaugă bara de căutare în bara de instrumente
 search-engine-default-header = Motor de căutare implicit
-search-engine-default-desc-2 = Acesta este motorul tău de căutare implicit din bara de adresă și bara de căutare. Îl poți schimba oricând.
+search-engine-default-desc-2 = Este motorul tău de căutare implicit din bara de adresă și bara de căutare. Îl poți schimba oricând.
 search-engine-default-private-desc-2 = Alege un alt motor de căutare implicit numai pentru ferestrele private
 search-separate-default-engine =
     .label = Folosește acest motor de căutare în ferestrele private
@@ -849,7 +846,7 @@ sync-syncing-across-devices-heading = Sincronizezi aceste elemente pe toate disp
 sync-currently-syncing-bookmarks = Marcaje
 sync-currently-syncing-history = Istoric
 sync-currently-syncing-tabs = File deschise
-sync-currently-syncing-logins-passwords = Credențiale și parole
+sync-currently-syncing-logins-passwords = Date de autentificare și parole
 sync-currently-syncing-passwords = Parole
 sync-currently-syncing-addresses = Adrese
 sync-currently-syncing-creditcards = Carduri de credit
@@ -884,7 +881,7 @@ sync-engine-tabs =
     .tooltiptext = O listă cu ce este deschis pe toate dispozitivele sincronizate
     .accesskey = T
 sync-engine-logins-passwords =
-    .label = Credențiale și parole
+    .label = Date de autentificare și parole
     .tooltiptext = Denumiri de utilizator și parole salvate
     .accesskey = L
 sync-engine-passwords =
@@ -991,7 +988,7 @@ forms-fill-logins-and-passwords =
     .label = Completează automat autentificări și parole
     .accesskey = i
 forms-saved-logins =
-    .label = Credențiale salvate…
+    .label = Date de autentificare salvate…
     .accesskey = L
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-usernames-and-passwords =
@@ -1031,7 +1028,7 @@ windows-passkey-settings-label = Gestionează cheile de acces în setările de s
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
-primary-password-os-auth-dialog-message-win = Pentru a crea o parolă primară, introdu credențialele Windows. Acest lucru ajută la protejarea securității conturilor tale.
+primary-password-os-auth-dialog-message-win = Pentru a crea o parolă primară, introdu datele de autentificare Windows. Ajută la protejarea securității conturilor tale.
 # This message can be seen by trying to add a Primary Password.
 # The macOS strings are preceded by the operating system with "Firefox is trying to "
 # and includes subtitle of "Enter password for the user "xxx" to allow this." These
@@ -1277,12 +1274,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Află mai multe
 content-blocking-etp-standard-tcp-title = Include protecția totală a cookie-urilor, cea mai puternică funcție de confidențialitate pe care am proiectat-o noi vreodată
 content-blocking-warning-title = Atenție!
 content-blocking-and-isolating-etp-warning-description-3 = Setarea poate face ca unele site-uri web să nu afișeze conținut sau să nu funcționeze corect. Oferim excepții opționale pentru site-urile web despre care știm că pot fi afectate de configurația ta. Pentru a reduce șansa apariției de site-uri web defecte, permite aceste excepții pentru elementele de urmărire. Dacă un site pare defect, poți dezactiva protecția împotriva urmăririi pentru site-ul respectiv ca să încarce tot conținutul și raportează problema ca să putem ajuta la remedierea ei pentru toți.
+content-blocking-warning-title-2 = Unele site-uri ar putea funcționa necorespunzător cu protecție strictă împotriva urmăririi
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } recomandă folosirea setărilor „Rezolvă problemele site-urilor” pentru reducerea funcționalităților și conținutului nefuncțional de pe site-uri. Dacă un site pare nefuncțional, încearcă să dezactivezi protecția împotriva urmăririi pentru site-ul respectiv ca să se încarce tot conținutul.
 content-blocking-and-isolating-etp-warning-description-2 = Această setare poate poate determina unele site-uri web să nu afișeze conținut sau să nu funcționeze corect. Dacă un site pare să fie defect, ai posibilitatea de a dezactiva protecția de urmărire pentru acel site pentru a încărca tot conținutul.
 content-blocking-warning-learn-how = Află cum
 content-blocking-baseline-exceptions =
     .label = Permite { -brand-short-name } să aplice automat excepțiile necesare pentru a evita întreruperi majore ale site-ului web.
+content-blocking-baseline-exceptions-2 =
+    .label = Ajută la încărcarea site-urilor și a funcționalităților prin deblocarea numai a elementelor esențiale care ar putea conține elemente de urmărire. Rezolvă majoritatea problemelor frecvente.
 content-blocking-convenience-exceptions =
     .label = Aplică automat excepții necesare doar pentru remedierea de probleme minore și pentru a face disponibile funcționalități utile.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Restaurează elemente cum ar fi videoclipuri într-un articol sau secțiunile de comentarii prin deblocarea componentelor care ar putea conține elemente de urmărire. Poate reduce problemele site-urilor dar oferă mai puțină protecție. Trebuie folosită cu remediile pentru probleme majore.
+content-blocking-baseline-label = Remediază problemele majore ale site-urilor (recomandat)
+content-blocking-convenience-label = Remediază problemele minore ale site-urilor
+content-blocking-exceptions-subheader = Remediază problemele site-urilor
+content-blocking-baseline-uncheck-warning-dialog-title = Sigur vrei să dezactivezi remediile?
+content-blocking-baseline-uncheck-warning-dialog-body = Această setare ajută la remedierea celor mai frecvente probleme ale site-urilor. Dacă o dezactivezi, unele site-uri ar putea să nu funcționeze, iar { -brand-short-name } nu va putea să ajute la rezolvarea acestor probleme.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Dezactivează remediile
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Menține activate remedierile
 content-blocking-reload-description = Va trebui să reîncarci filele pentru aplicarea acestor modificări.
 content-blocking-reload-tabs-button =
     .label = Reîncarcă toate filele
@@ -1438,8 +1450,6 @@ addon-recommendations-link = Află mai multe
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Raportarea datelor este dezactivată în configurația folosită
 collection-backlogged-crash-reports-with-link = Permite ca { -brand-short-name } să trimită în numele tău rapoarte de defecțiuni înregistrate în jurnal <a data-l10n-name="crash-reports-link">Află mai multe</a>
-    .accesskey = c
-collection-backlogged-crash-reports = Permite ca { -brand-short-name } să trimită în numele tău rapoarte de defecțiuni înregistrate în jurnal
     .accesskey = c
 privacy-segmentation-section-header = Funcționalități noi care îmbunătățesc navigarea
 privacy-segmentation-section-description = Când oferim funcționalități care îți utilizează datele pentru a-ți oferi o experiență mai personalizată:

@@ -134,8 +134,6 @@ menu-view-history-button =
     .label = Ferill
 menu-view-synced-tabs-sidebar =
     .label = Samstilltir flipar
-menu-view-megalist-sidebar =
-    .label = Lykilorð
 menu-view-full-zoom =
     .label = Aðdráttur
     .accesskey = ð
@@ -251,6 +249,10 @@ menu-profiles-manage-profiles =
     .label = Sýsla með notkunarsnið
 menu-profiles-new-profile =
     .label = Nýtt notkunarsnið
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (núverandi)
 
 ## Tools Menu
 

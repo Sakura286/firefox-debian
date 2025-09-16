@@ -452,7 +452,10 @@ available-updates-heading = Actualizaciones disponibles
 recent-updates-heading = Actualizaciones recientes
 release-notes-loading = Cargando…
 release-notes-error = Lo sentimos, hubo un error al cargar las notas de lanzamiento.
+addon-permissions-heading = Permisos
 addon-permissions-empty2 = Esta extensión no requiere de ningún permiso.
+addon-permissions-required-label = Requerido:
+addon-permissions-optional-label = Opcional:
 addon-permissions-empty = Esta extensión no requiere de ningún permiso.
 addon-permissions-required = Permisos requeridos para funcionalidad básica:
 addon-permissions-optional = Permisos opcionales para funcionalidad básica:
@@ -511,8 +514,6 @@ details-notification-hard-blocked-other =
     .message = Este complemento está bloqueado por violar las políticas de Mozilla y ha sido deshabilitado.
 details-notification-unsigned-link = Más información
 details-notification-blocked = { $name } ha sido deshabilitado debido a problemas de seguridad o estabilidad.
-details-notification-blocked2 =
-    .message = { $name } ha sido deshabilitado debido a problemas de seguridad o estabilidad.
 details-notification-blocked-link2 = Ver detalles
 details-notification-soft-blocked-extension-disabled =
     .message = Esta extensión está restringida por violar las políticas de Mozilla y ha sido deshabilitada. La puedes habilitar, pero podría ser riesgoso.
@@ -525,8 +526,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Ver detalles
 details-notification-blocked-link = Más información
 details-notification-softblocked = { $name } es conocido por causar problemas de seguridad o de estabilidad
-details-notification-softblocked2 =
-    .message = { $name } es conocido por causar problemas de seguridad o de estabilidad
 details-notification-softblocked-link = Más información
 details-notification-gmp-pending = { $name } será instalado en breve.
 details-notification-gmp-pending2 =
@@ -552,6 +551,10 @@ permissions-data-addon-button = Permisos y datos
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Utilizado por la extensión { $extensionName }
+addon-permissions-data-collection-heading = Recopilación de datos
+addon-permissions-data-collection-empty = El desarrollador dice que esta extensión no requiere recolección de datos.
+addon-data-collection-provided = Información proporcionada por el desarrollador de la extensión
+addon-data-collection-learnmore = Aprender más sobre la recopilación de datos
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

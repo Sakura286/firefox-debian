@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Нусха бардоштани пайванди тоза
     .accesskey = Н
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Нусха бардоштан бе пайгирии сомона
-    .accesskey = Н
 text-action-paste =
     .label = Гузоштан
     .accesskey = Г
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Пок кардан
 text-action-highlight-selection =
     .label = Ҷудокунии интихоб
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Шарҳ додан ба қисми интихобшуда
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

@@ -89,8 +89,6 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Απόκρυψη συντόμευσης chatbot
-genai-menu-no-provider =
-    .label = Ερώτηση σε chatbot ΤΝ
 genai-menu-choose-chatbot =
     .label = Επιλέξτε ένα chatbot ΤΝ
 genai-menu-ask-generic-2 =
@@ -126,6 +124,11 @@ genai-options-hide-shortcut =
     .label = Απόκρυψη συντόμευσης κατά την επιλογή κειμένου
 genai-options-about-chatbot =
     .label = Σχετικά με τα chatbot ΤΝ στο { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Επειδή η σελίδα είναι μεγάλη, αυτή είναι μια μερική σύνοψη.
 
 ## Chatbot footer
 
@@ -219,3 +222,44 @@ link-preview-reading-time =
         [one] Χρόνος ανάγνωσης: { $range } λεπτό
        *[other] Χρόνος ανάγνωσης: { $range } λεπτά
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Δεν είναι δυνατή η προεπισκόπηση αυτού του συνδέσμου
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Επίσκεψη στον σύνδεσμο
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Δεν ήταν δυνατή η δημιουργία των κύριων σημείων για αυτήν την ιστοσελίδα.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Κάτι πήγε στραβά.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Δοκιμή ξανά
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Ρυθμίσεις προεπισκόπησης συνδέσμων
+link-preview-settings-enable =
+    .label = Ενεργοποίηση προεπισκοπήσεων συνδέσμων
+    .description = Δείτε τον τίτλο, την περιγραφή της σελίδας και πολλά άλλα όταν χρησιμοποιείτε τη συντόμευση ή κάνετε δεξί κλικ σε έναν σύνδεσμο.
+link-preview-settings-key-points =
+    .label = Να επιτρέπεται στην τεχνητή νοημοσύνη η ανάγνωση της αρχής της σελίδας και η δημιουργία κύριων σημείων
+link-preview-settings-long-press =
+    .label = Συντόμευση: Κάντε κλικ παρατεταμένα στον σύνδεσμο για 1 δευτερόλεπτο (παρατεταμένο πάτημα)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Θέλετε να δείτε περισσότερα με την ΤΝ;
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = Το { -brand-short-name } χρησιμοποιεί τεχνητή νοημοσύνη για να διαβάσει την αρχή της σελίδας και να δημιουργήσει μερικά κύρια σημεία. Για την προστασία του απορρήτου σας, αυτό συμβαίνει στη συσκευή σας.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Νέο: Κάντε παρατεταμένο κλικ σε οποιονδήποτε σύνδεσμο για προεπισκόπηση
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Δείτε μια σύντομη περιγραφή, τον χρόνο ανάγνωσης και πολλά άλλα για να αποφασίσετε αν αξίζει να ανοίξετε τον σύνδεσμο. Διαθέσιμο και μέσω δεξιού κλικ.
+# Header for the key points section
+link-preview-key-points-header = Κύρια σημεία
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Τα κύρια σημεία δημιουργούνται με τεχνητή νοημοσύνη και ενδέχεται να περιέχουν λάθη.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Πρώτη ρύθμιση • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Θα δείτε τα κύρια σημεία πιο γρήγορα την επόμενη φορά.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Προβολή προεπισκόπησης
+# Onboarding card Close button
+link-preview-onboarding-close = Κλείσιμο

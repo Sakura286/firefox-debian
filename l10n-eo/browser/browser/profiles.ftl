@@ -95,6 +95,8 @@ profiles-light-theme = Hela
 profiles-dark-theme = Malhela
 # The default system theme
 profiles-system-theme = Sistemo
+profiles-system-theme-title =
+    .title = Apliki sisteman etoson
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Kalendula flavo
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -109,6 +111,38 @@ profiles-ocean-theme-2 = Oceana bluo
 profiles-terracotta-theme-2 = Brika ruĝo
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Muska verdo
+profiles-gray-theme = Griza
+profiles-gray-theme-title =
+    .title = Apliki grizan etoson
+profiles-yellow-theme = Flava
+profiles-yellow-theme-title =
+    .title = Apliki flavan etoson
+profiles-orange-theme = Oranĝa
+profiles-orange-theme-title =
+    .title = Apliki oranĝan etoson
+profiles-red-theme = Ruĝa
+profiles-red-theme-title =
+    .title = Apliki ruĝan etoson
+profiles-pink-theme = Roza
+profiles-pink-theme-title =
+    .title = Apliki rozan etoson
+profiles-purple-theme = Purpura
+profiles-purple-theme-title =
+    .title = Apliki purpuran etoson
+profiles-violet-theme = Viola
+profiles-violet-theme-title =
+    .title = Apliki violan etoson
+profiles-blue-theme = Blua
+profiles-blue-theme-title =
+    .title = Apliki bluan etoson
+profiles-green-theme = Verda
+profiles-green-theme-title =
+    .title = Apliki verdan etoson
+profiles-cyan-theme = Cejanblua
+profiles-cyan-theme-title =
+    .title = Apliki cejanbluan etoson
+profiles-custom-theme-title =
+    .title = Apliki personecigitan etoson
 
 ## Alternative text for default profile icons
 

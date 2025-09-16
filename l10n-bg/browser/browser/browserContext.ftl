@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Копиране на препратка без проследяване
     .accesskey = п
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Копиране на препратката без проследяване
-    .accesskey = п
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Преглед на описание
     .accesskey = о
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Търсене на изображения чрез { $engine }
 main-context-menu-video-save-as =
     .label = Запазване на видео като…
     .accesskey = в
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Показване на паролата
     .accesskey = П
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Нова

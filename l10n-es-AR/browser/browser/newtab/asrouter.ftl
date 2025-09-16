@@ -316,8 +316,11 @@ fxa-menu-message-close-button =
     .title = Cerrar
     .aria-label = Cerrar
 fxa-menu-message-sign-up-button = Registrarse
+fxa-menu-message-sign-in-button = Iniciar sesión
+fxa-menu-message-sync-button = Iniciar sincronización
 fxa-menu-message-sync-devices-primary-text = Sincronizar todos los dispositivos
 fxa-menu-message-sync-devices-secondary-text = Consiga su información instantáneamente — como marcadores y contrato — en cualquier lugar que se use { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = Lleve sus marcadores, contraseñas, historial y más instantáneamente a todas partes donde inició sesión en { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Sincronizar todos los dispositivos
 fxa-menu-message-backup-data-primary-text = Respaldar los datos del navegador
 fxa-menu-message-backup-data-secondary-text = Protección automática de marcadores, contraseñas y otra información en todos los dispositivos.
@@ -361,3 +364,43 @@ windows-10-eos-sync-toast-title = ¿Actualizando a Windows 11? No pierda marcado
 windows-10-eos-sync-toast-subtitle = Haga una copia de seguridad de sus datos para que { -brand-short-name } esté listo en cualquier momento, en esta PC o en la siguiente.
 windows-10-eos-sync-toast-primary-label = Comenzar
 windows-10-eos-sync-toast-secondary-label = Recordarme más tarde
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } no está precargado como otros navegadores de las grandes tecnológicas. Ese es el punto.
+windows-10-eos-challenger-sync-callout-subtitle = Al hacer una copia de seguridad de los marcadores y contraseñas de { -brand-product-name }, es más fácil llevar el navegador elegido a su próximo dispositivo.
+windows-10-eos-challenger-pin-callout-subtitle = Pegue { -brand-shorter-name } a la barra de tareas para que el navegador elegido esté siempre ahí cuando lo necesite.
+windows-10-eos-challenger-sync-primary-button = Hacer copia de seguridad de { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = Pegar { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } bloquea criptomineros, rastreadores de redes sociales y sistemas identificadores.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Los rastreadores no pueden identificar su dispositivo ni seguirlo por la web, porque nosotros no se lo permitimos.
+windows-10-eos-sync-callout-privacy-screen-2-title = Asegure sus contraseñas y marcadores para su próximo dispositivo.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Hacer una copia de seguridad de { -brand-shorter-name } facilita llevar sus datos y configuración de privacidad con usted.
+windows-10-eos-sync-callout-privacy-info-button = Ver lo que está bloqueado
+windows-10-eos-callout-addons-title = Pruebe complementos: actualizaciones simples, grandes impactos
+windows-10-eos-callout-addons-subtitle = Estas extensiones se eligieron para ayudarlo a mantenerse productivo, protegido y sin distracciones.
+windows-10-eos-callout-addons-primary-button = Ver nuestras selecciones
+windows-10-eos-sync-callout-addons-title = No pierda sus complementos al actualizar desde Windows 10.
+windows-10-eos-sync-callout-addons-subtitle = Sincronice ahora para que sus complementos de { -brand-product-name } estén siempre disponibles, incluso después de cambiar de dispositivo.
+windows-10-eos-sync-callout-next-button = Siguiente
+windows-10-eos-sync-callout-get-started-button = Empezar
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = ¡Llegaron las pestañas verticales y los grupos de pestañas!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Por pedido popular, { -brand-product-name } acaba de lanzar nuevas funciones para mantener la navegación optimizada y enfocada.
+windows-10-eos-feature-toast-whats-new-button = Qué hay de nuevo
+windows-10-eos-feature-toast-dismiss-button = Descartar
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Una protección de rastreo estricta puede causar errores en los sitios web .</strong> Solucione problemas comunes desbloqueando elementos esenciales que podrían contener rastreadores.
+etp-strict-exceptions-infobar-learn-more = Conocer más
+etp-strict-exceptions-infobar-button = Aplicar correcciones
+    .accesskey = A

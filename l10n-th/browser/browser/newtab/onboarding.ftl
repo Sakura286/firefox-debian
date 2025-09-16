@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = นำเข้าจ�
 mr1-onboarding-theme-header = ทำให้เป็นของคุณเอง
 mr1-onboarding-theme-subtitle = ปรับแต่ง { -brand-short-name } ด้วยชุดตกแต่ง
 mr1-onboarding-theme-secondary-button-label = ไม่ใช่ตอนนี้
-newtab-wallpaper-onboarding-title = ลองเลือกสีสันที่คุณชอบ
-newtab-wallpaper-onboarding-subtitle = เลือกรูปพื้นหลังเพื่อให้แท็บใหม่ของคุณดูสดใหม่
-newtab-wallpaper-onboarding-primary-button-label = ตั้งค่ารูปพื้นหลัง
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = ชุดตกแต่งของระบบ
 mr1-onboarding-theme-label-light = สว่าง
@@ -371,7 +368,7 @@ onboarding-sign-up-secondary-button = เริ่มการเรียกด
 
 onboarding-new-user-time-based-survey-title = คุณใช้ { -brand-short-name } มานานเท่าไรแล้ว?
 onboarding-new-user-familiarity-based-survey-title = คุณคุ้นเคยกับ { -brand-short-name } แค่ไหน?
-onboarding-new-user-survey-subtitle = คำติชมของคุณช่วยทำให้ { -brand-short-name } ดียิ่งขึ้นไปอีก
+onboarding-new-user-survey-subtitle = ข้อเสนอแนะของคุณช่วยทำให้ { -brand-short-name } ดียิ่งขึ้นไปอีก
 # When translating "next" it means the next screen in onboarding.
 onboarding-new-user-survey-next-button-label = ถัดไป
 onboarding-new-user-survey-legal-link-label = การเลือก “{ onboarding-new-user-survey-next-button-label }” แสดงว่าคุณยอมรับ<a data-l10n-name="privacy_notice">ประกาศความเป็นส่วนตัว</a>ของ { -brand-product-name }
@@ -448,10 +445,16 @@ onboarding-checklist-sign-up = ลงทะเบียนหรือลงช�
 
 tab-groups-onboarding-feature-callout-title = ลองใช้กลุ่มแท็บเพื่อลดความยุ่งเหยิงและให้คุณมีสมาธิได้มากขึ้น
 tab-groups-onboarding-feature-callout-subtitle = จัดระเบียบได้ด้วยการลากแท็บหนึ่งไปไว้ด้านบนของอีกแท็บหนึ่งเพื่อสร้างกลุ่มแรกของคุณ
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = ค้นหากลุ่มแท็บของคุณได้ตลอดเวลาในเมนู แสดงแท็บทั้งหมด
 tab-groups-onboarding-create-group-title-2 = ค้นหากลุ่มแท็บของคุณได้ตลอดเวลาที่นี่
 tab-groups-onboarding-create-group-no-alltabs-button-title = มองหากลุ่มของคุณได้โดยค้นหาในแถบที่อยู่
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = เมื่อคุณปิดกลุ่มแท็บไปแล้ว สามารถเปิดใหม่อีกครั้งได้ตลอดเวลาจากเมนู แสดงแท็บทั้งหมด
 tab-groups-onboarding-saved-groups-title-2 = เมื่อคุณปิดกลุ่มแท็บ คุณสามารถเปิดใหม่จากที่นี่เมื่อใดก็ได้
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = มองหากลุ่มที่ปิดไปของคุณได้โดยค้นหาในแถบที่อยู่
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = สามารถเปิดกลุ่มแท็บของคุณใหม่อีกครั้งได้ตลอดเวลาจากเมนู แสดงแท็บทั้งหมด
 tab-groups-onboarding-session-restore-title = เปิดกลุ่มแท็บของคุณใหม่ได้ตลอดเวลาที่นี่
 tab-groups-onboarding-dismiss = ตกลง
 

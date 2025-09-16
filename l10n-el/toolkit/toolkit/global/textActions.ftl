@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Αντιγραφή «καθαρού» συνδέσμου
     .accesskey = ν
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Αντιγραφή χωρίς καταγραφή ιστοτόπου
-    .accesskey = ν
 text-action-paste =
     .label = Επικόλληση
     .accesskey = π
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Απαλοιφή
 text-action-highlight-selection =
     .label = Επισήμανση επιλογής
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Ενότητα σχολίων
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

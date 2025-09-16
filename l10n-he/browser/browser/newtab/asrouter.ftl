@@ -309,8 +309,11 @@ fxa-menu-message-close-button =
     .title = סגירה
     .aria-label = סגירה
 fxa-menu-message-sign-up-button = הרשמה
+fxa-menu-message-sign-in-button = כניסה
+fxa-menu-message-sync-button = התחלה בסנכרון
 fxa-menu-message-sync-devices-primary-text = סנכרון כל המכשירים שלך
 fxa-menu-message-sync-devices-secondary-text = קבלה מיידית של כל המידע שלך - כמו סימניות וססמאות - בכל מקום בו יש לך את { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = קבלת הסימניות, הססמאות ופריטים נוספים שלך באופן מיידי - בכל מקום בו { -brand-short-name } מחובר לחשבון שלך.
 fxa-menu-message-sync-devices-collapsed-text = סנכרון כל המכשירים שלך
 fxa-menu-message-backup-data-primary-text = גיבוי נתוני הדפדפן שלך
 fxa-menu-message-backup-data-secondary-text = הגנה אוטומטית על סימניות, ססמאות ונתונים אחרים בכל המכשירים שלך.
@@ -354,3 +357,43 @@ windows-10-eos-sync-toast-title = בכוונתך לשדרג ל־Windows 11? כד
 windows-10-eos-sync-toast-subtitle = ניתן לגבות את הנתונים שלך כך ש־{ -brand-short-name } יהיה מוכן לעבודה בכל עת, במחשב זה או במחשב הבא.
 windows-10-eos-sync-toast-primary-label = תחילת עבודה
 windows-10-eos-sync-toast-secondary-label = להזכיר לי מאוחר יותר
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = ‏{ -brand-product-name } אינו מותקן מראש כמו דפדפנים של חברות גדולות אחרות. זוהי בדיוק הנקודה.
+windows-10-eos-challenger-sync-callout-subtitle = כשהסימניות והססמאות שלך ה־{ -brand-product-name } שלך מגובים, קל יותר להעביר את הדפדפן שבחרת למכשיר הבא שלך.
+windows-10-eos-challenger-pin-callout-subtitle = ניתן להצמיד את { -brand-shorter-name } לשורת המשימות שלך כך שהדפדפן שבחרת תמיד יהיה זמין כשצריכים אותו.
+windows-10-eos-challenger-sync-primary-button = גיבוי { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = נעיצת { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = ‏{ -brand-product-name } חוסם כורי מטבעות דיגיטליים, רכיבי מעקב של מדיה חברתית ורכיבי זהות דיגיטלית.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = רכיבי מעקב לא יכולים לזהות את המכשיר שלך או לעקוב אחריך ברחבי הרשת - מכיוון שאנחנו לא מאפשרים להם.
+windows-10-eos-sync-callout-privacy-screen-2-title = כדאי לאבטח את הססמאות והסימניות שלך עבור המכשיר הבא שלך.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = גיבוי { -brand-shorter-name } מקל עליך לקחת את הנתונים וההגדרות הפרטיות שלך יחד איתך.
+windows-10-eos-sync-callout-privacy-info-button = הצגת הפריטים שנחסמים
+windows-10-eos-callout-addons-title = כדאי לנסות תוספות: שדרוגים פשוטים עם השפעות גדולות
+windows-10-eos-callout-addons-subtitle = הרחבות אלו נבחרו כדי לעזור לך להישאר פרודוקטיבי, מוגן וללא הסחות דעת.
+windows-10-eos-callout-addons-primary-button = הצגת המומלצים שלנו
+windows-10-eos-sync-callout-addons-title = לא לאבד את התוספות שלך בעת השדרוג מ־Windows 10.
+windows-10-eos-sync-callout-addons-subtitle = כדאי לסנכרן עכשיו כדי שהתוספות שלך ב־{ -brand-product-name } תהיינה זמינות תמיד, גם לאחר החלפת מכשיר.
+windows-10-eos-sync-callout-next-button = הבא
+windows-10-eos-sync-callout-get-started-button = תחילת עבודה
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = לשוניות אנכיות וקבוצות לשוניות כבר כאן!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = בתגובה לביקוש הרב, { -brand-product-name } השיקה תכונות חדשות לגלישה חלקה ומרוכזת יותר.
+windows-10-eos-feature-toast-whats-new-button = מה חדש
+windows-10-eos-feature-toast-dismiss-button = סגירה
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>הגנת מעקב מחמירה עלולה לגרום לאתרים לא לעבוד כראוי.</strong> ניתן לתקן בעיות נפוצות על־ידי ביטול חסימה של אלמנטים חיוניים שעשויים להכיל רכיבי מעקב.
+etp-strict-exceptions-infobar-learn-more = מידע נוסף
+etp-strict-exceptions-infobar-button = להחיל תיקונים
+    .accesskey = ת

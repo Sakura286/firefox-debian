@@ -34,7 +34,7 @@ appmenuitem-extensions =
 appmenuitem-addons-and-themes =
     .label = Suplimente și teme
 appmenuitem-print =
-    .label = Tipărește…
+    .label = Listează…
 appmenuitem-find-in-page =
     .label = Caută în pagină…
 appmenuitem-translate =
@@ -281,7 +281,7 @@ appmenu-developer-tools-subheader = Instrumente pentru browser
 appmenu-developer-tools-extensions =
     .label = Extensii pentru dezvoltatori
 appmenuitem-report-broken-site =
-    .label = Raportează site-ul nefuncțional
+    .label = Raportează site nefuncțional
 
 ## Panel for privacy and security products
 

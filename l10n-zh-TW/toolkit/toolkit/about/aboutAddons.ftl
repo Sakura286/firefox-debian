@@ -450,7 +450,10 @@ available-updates-heading = 可用的更新
 recent-updates-heading = 最近的更新
 release-notes-loading = 載入中…
 release-notes-error = 抱歉，載入發行公告時發生錯誤。
+addon-permissions-heading = 權限
 addon-permissions-empty2 = 此擴充套件並未要求任何權限。
+addon-permissions-required-label = 必要：
+addon-permissions-optional-label = 選擇性：
 addon-permissions-empty = 此擴充套件並未要求任何權限
 addon-permissions-required = 核心功能需要下列權限：
 addon-permissions-optional = 選用功能需要下列權限：
@@ -509,8 +512,6 @@ details-notification-hard-blocked-other =
     .message = 此附加元件違反 Mozilla 的政策規定，已被停用。
 details-notification-unsigned-link = 更多資訊
 details-notification-blocked = 因為安全性或穩定性因素，{ $name } 已被停用。
-details-notification-blocked2 =
-    .message = 因為安全性或穩定性因素，{ $name } 已被停用。
 details-notification-blocked-link2 = 檢視詳細資訊
 details-notification-soft-blocked-extension-disabled =
     .message = 此擴充套件違反了 Mozilla 的政策規定，已被停用。您還是可以開啟，但可能會有風險。
@@ -523,8 +524,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = 檢視詳細資訊
 details-notification-blocked-link = 更多資訊
 details-notification-softblocked = 已知 { $name } 會造成安全性或穩定性問題。
-details-notification-softblocked2 =
-    .message = 已知 { $name } 會造成安全性或穩定性問題。
 details-notification-softblocked-link = 更多資訊
 details-notification-gmp-pending = 即將安裝 { $name }。
 details-notification-gmp-pending2 =
@@ -550,6 +549,10 @@ permissions-data-addon-button = 權限與資料
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = 擴充套件 { $extensionName } 使用
+addon-permissions-data-collection-heading = 資料收集
+addon-permissions-data-collection-empty = 開發者聲稱此擴充套件不要求收集任何資料。
+addon-data-collection-provided = 資訊由擴充套件開發者提供
+addon-data-collection-learnmore = 了解資料收集的更多資訊
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

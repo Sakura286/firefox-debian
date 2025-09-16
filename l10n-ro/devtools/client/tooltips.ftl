@@ -34,6 +34,7 @@ inactive-css-not-display-block-on-floated = Valoarea <strong>display</strong> a 
 inactive-css-not-display-block-on-floated-2 = Valoarea <strong>display</strong> a fost modificată de motor în <strong>{ $display }</strong> deoarece elementul este <strong>flotant</strong>.
 inactive-css-only-non-grid-or-flex-item = <strong>{ $property }</strong> nu are niciun efect pentru că nu poate fi folosită pe elemente de grilă sau flex.
 inactive-css-not-block = <strong>{ $property }</strong> nu are niciun efect pentru că se aplică numai la elemente la nivel de bloc.
+inactive-css-not-block-container = <strong>{ $property }</strong> nu are niciun efect asupra acestui element pentru că se aplică numai la elemente de container în bloc.
 inactive-css-not-floated = <strong>{ $property }</strong> nu are niciun efect pentru că se aplică numai elementelor flotante.
 inactive-css-property-is-impossible-to-override-in-visited = Imposibil de redefinit <strong>{ $property }</strong> din cauza restricției <strong>:visited</strong>.
 inactive-css-position-property-on-unpositioned-box = <strong>{ $property }</strong>nu are niciun efect asupra acestui element pentru că nu este element poziționat.
@@ -71,6 +72,7 @@ inactive-css-text-wrap-balance-lines-exceeded =
     }
 inactive-css-text-wrap-balance-fragmented = <strong>{ $property }</strong> nu are niciun efect asupra acestui element pentru că e fragmentat, adică are conținutul împărțit pe mai multe coloane sau pagini.
 inactive-css-no-width-height = <strong>{ $property }</strong> nu are niciun efect asupra acestui element pentru că nu i se pot seta lățimea și înălțimea.
+inactive-css-no-principal-box = <strong>{ $property }</strong> nu are niciun efect asupra acestui element pentru că nu creează o cutie principală.
 
 ## In the Rule View when a CSS property cannot be successfully applied we display
 ## an icon. When this icon is hovered this message is displayed to explain how
@@ -93,6 +95,7 @@ inactive-css-non-replaced-inline-or-table-column-or-column-group-fix = Încearc�
 inactive-css-not-display-block-on-floated-fix = Încearcă să elimini <strong>float</strong> sau să adaugi <strong>display:block</strong>. { learn-more }
 inactive-css-only-non-grid-or-flex-item-fix = Încearcă să modifici valoarea <strong>display</strong> containerului elementului în altceva decât  <strong>flex</strong>, <strong>grid</strong>, <strong>inline-flex</strong> sau <strong>inline-grid</strong> ori eliminând <strong>float</strong>. { learn-more }
 inactive-css-not-block-fix = Încearcă să adaugi proprietăți precum <strong>display:block</strong> sau <strong>float:left</strong>. { learn-more }
+inactive-css-not-block-container-fix = Încearcă să adaugi <strong>display:block</strong>, <strong>display:inline-block</strong> sau <strong>display:flow-root</strong>. { learn-more }
 inactive-css-not-floated-fix = Încearcă să adaugi proprietatea <strong>float</strong> cu o valoare diferită de <strong>none</strong>. { learn-more }
 inactive-css-position-property-on-unpositioned-box-fix = Încearcă să îi setezi proprietatea <strong>poziție</strong> pe altceva decât <strong>static</strong>. { learn-more }
 inactive-css-only-replaced-elements-fix = Asigură-te că adaugi proprietatea la un element înlocuit. { learn-more }
@@ -109,6 +112,7 @@ inactive-css-resize-fix = Încearcă să setezi <strong>overflow</strong> la alt
 inactive-css-ruby-element-fix = Încearcă să modifici <strong>font-size</strong> pentru textul ruby. { learn-more }
 inactive-css-text-wrap-balance-lines-exceeded-fix = Încercați să reduceți numărul de rânduri. { learn-more }
 inactive-css-text-wrap-balance-fragmented-fix = Evită fragmentarea conținutului elementului, de ex. prin eliminarea coloanelor sau folosind <strong>page-break-inside:avoid</strong>. { learn-more }
+inactive-css-no-principal-box-fix = Încearcă să adaugi o valoare de <strong>display</strong>, care creează o cutie principală, cum ar fi <strong>block</strong>, <strong>inline-block</strong>, <strong>flex</strong> sau <strong>grid</strong>. { learn-more }
 
 ## In the Rule View when a CSS property may have compatibility issues with other browsers
 ## we display an icon. When this icon is hovered this message is displayed to explain why

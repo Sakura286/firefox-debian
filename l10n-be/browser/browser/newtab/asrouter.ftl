@@ -319,8 +319,11 @@ fxa-menu-message-close-button =
     .title = Закрыць
     .aria-label = Закрыць
 fxa-menu-message-sign-up-button = Зарэгістравацца
+fxa-menu-message-sign-in-button = Увайсці
+fxa-menu-message-sync-button = Пачаць сінхранізацыю
 fxa-menu-message-sync-devices-primary-text = Сінхранізуйце ўсе вашы прылады
 fxa-menu-message-sync-devices-secondary-text = Імгненна атрымайце вашу інфармацыю (напр., закладкі і паролі) ўсюды, дзе вы карыстаецеся { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = Імгненна атрымлівайце свае закладкі, паролі і многае іншае — усюды, дзе вы ўвайшлі ў { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Сінхранізуйце ўсе вашы прылады
 fxa-menu-message-backup-data-primary-text = Зрабіце рэзервовую копію дадзеных браўзера
 fxa-menu-message-backup-data-secondary-text = Аўтаматычна абараняйце закладкі, паролі і іншую інфармацыю на ўсіх вашых прыладах.
@@ -364,3 +367,43 @@ windows-10-eos-sync-toast-title = Абнаўляецеся да Windows 11? Не
 windows-10-eos-sync-toast-subtitle = Зрабіце рэзервовую копію сваіх дадзеных, каб { -brand-short-name } быў гатовы да выкарыстання ў любы час, як на гэтым, так і на наступным камп'ютары.
 windows-10-eos-sync-toast-primary-label = Пачаць
 windows-10-eos-sync-toast-secondary-label = Нагадаць пазней
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } не загружаны загадзя, як іншыя браўзеры буйных тэхналагічных кампаній. У гэтым і сэнс.
+windows-10-eos-challenger-sync-callout-subtitle = Калі вы створыце рэзервовую копію закладак і пароляў { -brand-product-name }, вам будзе прасцей перанесці абраны вамі браўзер на наступную прыладу.
+windows-10-eos-challenger-pin-callout-subtitle = Замацуйце { -brand-shorter-name } на панэлі задач, каб абраны вамі браўзер заўсёды быў пад рукой, калі ён спатрэбіцца.
+windows-10-eos-challenger-sync-primary-button = Рэзервовая копія { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = Замацаваць { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } блакуе крыптамайнеры, трэкеры сацыяльных сетак і збіральнікі лічбавых адбіткаў.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Трэкеры не могуць ідэнтыфікаваць вашу прыладу або сачыць за вамі ў інтэрнэце — таму што мы ім гэтага не дазваляем.
+windows-10-eos-sync-callout-privacy-screen-2-title = Забяспечце свае паролі і закладкі для наступнай прылады.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Рэзервовае капіяванне { -brand-shorter-name } дазваляе лёгка забраць з сабой вашы дадзеныя і налады прыватнасці.
+windows-10-eos-sync-callout-privacy-info-button = Паглядзець, што заблакавана
+windows-10-eos-callout-addons-title = Паспрабуйце дадаткі: простыя паляпшэнні, вялікі ўплыў
+windows-10-eos-callout-addons-subtitle = Гэтыя пашырэнні былі выбраны, каб дапамагчы вам заставацца прадуктыўнымі, абароненымі і не губляць увагу.
+windows-10-eos-callout-addons-primary-button = Паглядзіце нашы выбары
+windows-10-eos-sync-callout-addons-title = Не страцьце свае дадаткі пры абнаўленні з Windows 10.
+windows-10-eos-sync-callout-addons-subtitle = Сінхранізуйце зараз, каб вашы дадаткі { -brand-product-name } былі заўсёды даступныя, нават пасля змены прылады.
+windows-10-eos-sync-callout-next-button = Далей
+windows-10-eos-sync-callout-get-started-button = Пачаць
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Вертыкальныя карткі і групы картак тут!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Па шматлікіх просьбах { -brand-product-name } дадаў новыя функцыі, каб зрабіць ваша агляданне сайтаў больш зручным і мэтанакіраваным.
+windows-10-eos-feature-toast-whats-new-button = Што новага
+windows-10-eos-feature-toast-dismiss-button = Адхіліць
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Строгая ахова ад сачэння можа прывесці да няспраўнасці сайтаў.</strong> Выпраўце распаўсюджаныя праблемы, разблакаваўшы важныя элементы, якія могуць утрымліваць трэкеры.
+etp-strict-exceptions-infobar-learn-more = Даведацца больш
+etp-strict-exceptions-infobar-button = Ужыць выпраўленні
+    .accesskey = У

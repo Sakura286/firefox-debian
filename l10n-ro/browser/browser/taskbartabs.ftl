@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Adaugă fila în bara de sarcini
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Elimină fila din bara de sarcini
+taskbar-tab-urlbar-button-show = Afișează acțiunea paginii aplicației web
+taskbar-tab-urlbar-button-hide = Ascunde acțiunea paginii aplicației web
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = Aplicație web { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = Aplicații web { -brand-short-name }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Dezactivează sunetul filei
+taskbar-tab-audio-unmute =
+    .tooltiptext = Activează sunetul filei

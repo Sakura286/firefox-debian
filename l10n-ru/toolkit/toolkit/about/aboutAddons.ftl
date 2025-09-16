@@ -473,7 +473,10 @@ available-updates-heading = Доступные обновления
 recent-updates-heading = Недавно обновлённые
 release-notes-loading = Загрузка…
 release-notes-error = При загрузке примечаний к выпуску возникли проблемы.
+addon-permissions-heading = Разрешения
 addon-permissions-empty2 = Это расширение не требует никаких разрешений.
+addon-permissions-required-label = Требуется:
+addon-permissions-optional-label = Необязательно:
 addon-permissions-empty = Это расширение не требует дополнительных разрешений
 addon-permissions-required = Необходимые разрешения для основных функций:
 addon-permissions-optional = Необязательные разрешения для дополнительных функций:
@@ -532,8 +535,6 @@ details-notification-hard-blocked-other =
     .message = Это дополнение заблокировано за нарушение политик Mozilla, и было отключено.
 details-notification-unsigned-link = Подробная информация
 details-notification-blocked = { $name } было отключено из-за проблем со стабильностью или безопасностью.
-details-notification-blocked2 =
-    .message = { $name } было отключено из-за проблем со стабильностью или безопасностью.
 details-notification-blocked-link2 = Узнать подробнее
 details-notification-soft-blocked-extension-disabled =
     .message = Это расширение ограничено за нарушение политик Mozilla и было отключено. Вы можете включить его, но это может быть рискованно.
@@ -546,8 +547,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Узнать подробнее
 details-notification-blocked-link = Подробная информация
 details-notification-softblocked = { $name } вызывает проблемы со стабильностью или безопасностью.
-details-notification-softblocked2 =
-    .message = { $name } вызывает проблемы со стабильностью или безопасностью.
 details-notification-softblocked-link = Подробная информация
 details-notification-gmp-pending = { $name } будет скоро установлено.
 details-notification-gmp-pending2 =
@@ -573,6 +572,10 @@ permissions-data-addon-button = Разрешения и данные
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Используется расширением { $extensionName }
+addon-permissions-data-collection-heading = Сбор данных
+addon-permissions-data-collection-empty = Разработчик сообщает, что это расширение не требует сбора данных.
+addon-data-collection-provided = Информация предоставлена разработчиком расширения
+addon-data-collection-learnmore = Узнайте больше о сборе данных
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

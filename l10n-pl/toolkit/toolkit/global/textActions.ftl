@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Kopiuj odnośnik bez elementów śledzących
     .accesskey = b
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Kopiuj bez elementów śledzących
-    .accesskey = b
 text-action-paste =
     .label = Wklej
     .accesskey = e
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Wyczyść
 text-action-highlight-selection =
     .label = Wyróżnij zaznaczenie
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Dodaj komentarz do zaznaczenia
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

@@ -468,7 +468,10 @@ available-updates-heading = Saatavilla olevat päivitykset
 recent-updates-heading = Tuoreet päivitykset
 release-notes-loading = Ladataan…
 release-notes-error = Julkaisutietojen lataaminen epäonnistui.
+addon-permissions-heading = Käyttöoikeudet
 addon-permissions-empty2 = Tämä laajennus ei vaadi mitään oikeuksia.
+addon-permissions-required-label = Vaadittu:
+addon-permissions-optional-label = Valinnainen:
 addon-permissions-empty = Tämä laajennus ei vaadi mitään oikeuksia
 addon-permissions-required = Vaaditut käyttöoikeudet ydintoiminnoille:
 addon-permissions-optional = Valinnaiset käyttöoikeudet lisätoiminnoille:
@@ -527,8 +530,6 @@ details-notification-hard-blocked-other =
     .message = Tämä lisäosa on estetty Mozillan käytäntöjen rikkomisen vuoksi, ja se on poistettu käytöstä.
 details-notification-unsigned-link = Lisätietoja
 details-notification-blocked = Lisäosa { $name } poistettiin käytöstä turvallisuus- tai vakausongelmien takia.
-details-notification-blocked2 =
-    .message = Lisäosa { $name } poistettiin käytöstä turvallisuus- tai vakausongelmien takia.
 details-notification-blocked-link2 = Näytä yksityiskohdat
 details-notification-soft-blocked-extension-disabled =
     .message = Tämä laajennus on rajoitettu Mozillan käytäntöjen rikkomisen vuoksi, ja se on poistettu käytöstä. Voit ottaa laajennuksen käyttöön, mutta se voi olla riskialtista.
@@ -541,8 +542,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Näytä yksityiskohdat
 details-notification-blocked-link = Lisätietoja
 details-notification-softblocked = Lisäosa { $name } aiheuttaa tunnetusti turvallisuus- tai vakausongelmia.
-details-notification-softblocked2 =
-    .message = Lisäosa { $name } aiheuttaa tunnetusti turvallisuus- tai vakausongelmia.
 details-notification-softblocked-link = Lisätietoja
 details-notification-gmp-pending = { $name } asennetaan kohta.
 details-notification-gmp-pending2 =
@@ -568,6 +567,10 @@ permissions-data-addon-button = Käyttöoikeudet ja data
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Käytetään laajennuksessa { $extensionName }
+addon-permissions-data-collection-heading = Tiedonkeruu
+addon-permissions-data-collection-empty = Kehittäjän mukaan tämä laajennus ei vaadi tiedonkeruuta.
+addon-data-collection-provided = Yksityiskohdat toimitti laajennuksen kehittäjä
+addon-data-collection-learnmore = Lue lisää tiedonkeruusta
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

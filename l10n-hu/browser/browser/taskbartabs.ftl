@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Lap hozzáadása a tálcához
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Lap eltávolítása a tálcáról
+taskbar-tab-urlbar-button-show = Webalkalmazás oldalműveleteinek megjelenítése
+taskbar-tab-urlbar-button-hide = Webalkalmazás oldalműveleteinek elrejtése
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = { $name } webalkalmazás
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = { -brand-short-name } webalkalmazások
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Lap némítása
+taskbar-tab-audio-unmute =
+    .tooltiptext = Lap némításának feloldása

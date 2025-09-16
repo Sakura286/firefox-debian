@@ -133,8 +133,6 @@ menu-view-history-button =
     .label = History
 menu-view-synced-tabs-sidebar =
     .label = Synced Tabs
-menu-view-megalist-sidebar =
-    .label = Passwords
 menu-view-full-zoom =
     .label = Zoom
     .accesskey = Z
@@ -247,9 +245,9 @@ menu-bookmarks-mobile =
 menu-profiles =
     .label = Profiles
 menu-profiles-manage-profiles =
-    .label = Manage profiles
+    .label = Manage Profiles
 menu-profiles-new-profile =
-    .label = New profile
+    .label = New Profile
 # Variables:
 #  $profileName (String): the name of the users profile
 menu-profiles-current =

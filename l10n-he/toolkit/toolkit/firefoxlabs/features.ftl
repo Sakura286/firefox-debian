@@ -21,6 +21,8 @@ experimental-features-group-webpage-display =
     .label = תצוגה של דפי אינטרנט
 experimental-features-group-customize-browsing =
     .label = התאמה אישית של הגלישה שלך
+experimental-features-group-productivity =
+    .label = פרודקטיביות
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = ססמאות בסרגל הצד
@@ -52,3 +54,18 @@ experimental-features-fx-web-apps =
     .label = הוספת לשוניות לשורת המשימות שלך
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
 experimental-features-fx-web-apps-description = פתיחת אתרים שבהם מבקרים לעתים קרובות כיישומון רשת משורת המשימות שלך. יש לחפש אחר הסמל ״הוספת לשונית לשורת המשימות״ מצד שמאל לשורת הכתובת כדי לפתוח את האתר ההוא בחלון מפושט עם כל ההגנות של { -brand-product-name }. <a data-l10n-name="connect">שיתוף משוב</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = רשימות ב־{ -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = לזכור את רשימת המשימות שלך בעת פתיחת כל לשונית חדשה. מרשימת אריזה ועד רשימת קניות, ניתן לערוך את התוכניות שלך ב־{ -brand-product-name }. <a data-l10n-name="connect">שיתוף משוב</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = שעון עצר ב־{ -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = ניתן להגדיר שעון עצר שיעזור לך להישאר בריכוז, לדחוף אותך להישאר במסלול הנכון, או להזכיר לך להיטען מחדש. <a data-l10n-name="connect">שיתוף משוב</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = רשימות ושעון עצר ב־{ -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = לזכור את רשימת המשימות שלך בעת פתיחת כל לשונית חדשה. מרשימת אריזה ועד רשימת קניות, ניתן לערוך את התוכניות שלך ב־{ -brand-product-name }. ניתן להגדיר שעון עצר כדי להשאיר אותך במיקוד, לעודד אותך להישאר במסלול, או להזכיר לך להתרענן. <a data-l10n-name="connect">שיתוף משוב</a>

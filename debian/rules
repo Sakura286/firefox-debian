@@ -27,7 +27,7 @@ SYSTEM_LIBS = zlib ffi libevent
 ifeq (,$(filter bullseye,$(DIST)))
 SYSTEM_LIBS += nspr vpx
 endif
-ifeq (,$(filter bullseye bookworm,$(DIST)))
+ifeq (,$(filter bullseye bookworm trixie,$(DIST)))
 SYSTEM_LIBS += nss
 endif
 
